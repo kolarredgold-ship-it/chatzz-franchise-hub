@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://bangarpet-chaatz-franchise-hub.lovable.app/sitemap.xml
+Sitemap: https://bangarpetchatzz.com/sitemap.xml
