@@ -13,7 +13,7 @@ const slides = [
     badge: "Franchise Opportunity",
     quote: "Be Your Own Boss",
     title: "Bangarpet Chatzz",
-    line: "Start your chaat & pani puri business with authentic recipes and training support.",
+    line: "Explore a Bangarpet chats franchise with Bangarpet Chatzz — authentic chaat and pani puri recipes, business training and branding support.",
     cta: { label: "Explore Models", href: "#models" },
   },
   {
