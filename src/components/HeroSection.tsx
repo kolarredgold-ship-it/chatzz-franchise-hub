@@ -10,8 +10,8 @@ const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested
 const slides = [
   {
     icon: Sparkles,
-    badge: "Franchise Opportunity",
-    quote: "Be Your Own Boss",
+    badge: "Bangarpet Chats Franchise",
+    quote: "Be Your Own Boss. Build Your Own Future.",
     title: "Bangarpet Chatzz",
     line: "Explore a Bangarpet chats franchise with Bangarpet Chatzz — authentic chaat and pani puri recipes, business training and branding support.",
     cta: { label: "Explore Models", href: "#models" },
