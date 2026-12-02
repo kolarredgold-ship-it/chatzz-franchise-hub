@@ -22,7 +22,7 @@ import { PageHead } from "@/components/PageHead";
 
 const Index = () => (
   <div className="min-h-screen">
-    <PageHead title="Bangarpet Chatzz – Franchise & Training (bangarpet chats)" description="Explore Bangarpet Chatzz training, franchise branding, ₹5 lakh kiosk and ₹15 lakh café total investment options. Enquire on WhatsApp." path="/" />
+    <PageHead title="Bangarpet Chatzz – Franchise & Training (bangarpet chats)" description="Explore Bangarpet chats and chaats franchise options with Bangarpet Chatzz in Karnataka: training, branding, ₹5 lakh kiosk and ₹15 lakh café total investments. Enquire on WhatsApp." path="/" />
     <Header />
     <main>
       <HeroSection />

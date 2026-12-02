@@ -1,6 +1,6 @@
 import data from "./franchise-guides.json";
 
-export const SITE_URL = "https://bangarpet-chaatz-franchise-hub.lovable.app";
+export const SITE_URL = "https://bangarpetchatzz.com";
 export const franchiseGuides = data;
 export const guideCategories = [...new Set(data.map(guide => guide.category))];
 

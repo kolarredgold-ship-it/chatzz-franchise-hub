@@ -1,7 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { franchiseGuides, guideEnquiry, guidesByCategory } from "./franchise-guides";
+import { franchiseGuides, guideEnquiry, guidesByCategory, SITE_URL } from "./franchise-guides";
 
 describe("franchise research collection", () => {
+  it("uses the brand domain as the preferred address for public pages", () => {
+    expect(SITE_URL).toBe("https://bangarpetchatzz.com");
+  });
   it("provides exactly 100 individually addressable guides", () => {
     expect(franchiseGuides).toHaveLength(100);
     expect(new Set(franchiseGuides.map(g => g.slug)).size).toBe(100);
