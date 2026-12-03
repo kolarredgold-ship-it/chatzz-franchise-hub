@@ -98,7 +98,7 @@
   h6 {
     font-family: inherit;
     font-weight: 800;
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
     line-height: 1.2;
   }
 }
@@ -107,15 +107,15 @@
 @layer components {
   /* Small uppercase label that sits above a section title */
   .eyebrow {
-    @apply block mb-4 text-xs font-bold uppercase tracking-[0.2em] text-primary;
+    @apply block mb-4 text-xs font-bold uppercase text-primary;
   }
   /* Section title */
   .h-sec {
-    @apply text-3xl md:text-5xl font-extrabold tracking-tight leading-[1.15];
+    @apply text-3xl md:text-4xl font-extrabold leading-[1.15];
   }
   /* Card / panel title */
   .h-card {
-    @apply text-base font-bold tracking-tight;
+    @apply text-base font-extrabold;
   }
 }
 

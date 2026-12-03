@@ -34,7 +34,7 @@ const Header = () => {
           </Button>
         </nav>
 
-        <Button variant="ghost" size="icon" className="lg:hidden shrink-0" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
+        <Button variant="ghost" size="icon" className="lg:hidden shrink-0 min-h-11 min-w-11" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </Button>
       </div>

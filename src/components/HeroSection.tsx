@@ -63,7 +63,7 @@ const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative overflow-hidden flex items-center">
+    <section className="relative overflow-hidden flex items-center bg-foreground">
       {/* Background image */}
       <div className="absolute inset-0">
         <img
@@ -72,8 +72,7 @@ const HeroSection = () => {
           className="w-full h-full object-cover"
         />
         {/* Overlay gradients for readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-foreground/90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-transparent to-foreground/40" />
+        <div className="absolute inset-0 bg-foreground/65" />
       </div>
 
       <Carousel
@@ -82,35 +81,29 @@ const HeroSection = () => {
         className="relative w-full"
         aria-label="Bangarpet Chatzz business models"
       >
-        <CarouselContent>
+        <CarouselContent className="ml-0">
           {slides.map((slide, index) => {
             const Heading = index === 0 ? "h1" : "h2";
             return (
-            <CarouselItem key={slide.title}>
-              <div className="container relative max-w-5xl mx-auto px-12 md:px-20 py-12 text-center min-h-[min(760px,82svh)] flex flex-col items-center justify-center">
-                <span className="inline-block mb-5 text-xs font-bold uppercase text-secondary">
-                  {slide.badge}
+            <CarouselItem key={slide.title} className="pl-0">
+              <div className="container relative max-w-6xl mx-auto px-6 md:px-10 pt-8 pb-20 min-h-[480px] md:min-h-[620px] flex flex-col items-start justify-center text-left">
+                <span className="flex items-center gap-2 mb-4 text-xs font-bold uppercase text-secondary">
+                  <slide.icon className="h-4 w-4 shrink-0" aria-hidden="true" />{slide.badge}
                 </span>
-
-                <slide.icon className="h-9 w-9 text-secondary mb-5" aria-hidden="true" />
-
-                <p className="text-secondary text-lg md:text-2xl font-extrabold mb-4">
-                  “{slide.quote}”
-                </p>
-
-                <Heading className="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-5 text-background drop-shadow-2xl">
+                <Heading className="max-w-3xl text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-3 text-background">
                   {slide.title}
                 </Heading>
-
-                <p className="text-sm md:text-lg text-background/80 mb-7 max-w-2xl mx-auto leading-relaxed font-medium">
+                <p className="max-w-xl text-secondary text-base md:text-xl font-extrabold mb-4">
+                  {slide.quote}
+                </p>
+                <p className="text-sm md:text-base text-background/90 mb-6 max-w-xl leading-relaxed">
                   {slide.line}
                 </p>
-
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                  <Button asChild size="lg" className="text-sm md:text-base px-5 shadow-xl shadow-primary/40 rounded-full">
+                <div className="grid grid-cols-2 sm:flex w-full sm:w-auto gap-3">
+                  <Button asChild size="lg" className="h-auto min-h-12 text-xs md:text-sm px-3 md:px-5 rounded-md whitespace-normal">
                     <a href={slide.cta.href}>{slide.cta.label} <ArrowRight className="ml-2 h-5 w-5" /></a>
                   </Button>
-                  <Button asChild size="lg" className="text-sm md:text-base px-5 rounded-full bg-background text-foreground hover:bg-background/90">
+                  <Button asChild size="lg" className="h-auto min-h-12 text-xs md:text-sm px-3 md:px-5 rounded-md bg-background text-foreground hover:bg-background/90 whitespace-normal">
                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="mr-2 h-5 w-5" /> WhatsApp Enquiry
                     </a>
@@ -121,14 +114,10 @@ const HeroSection = () => {
           );})}
         </CarouselContent>
 
-        <CarouselPrevious
-          title="Previous slide"
-          className="left-1 md:left-5 h-9 w-9 border-background/30 bg-background/10 text-background hover:bg-background/20 hover:text-secondary"
-        />
-        <CarouselNext
-          title="Next slide"
-          className="right-1 md:right-5 h-9 w-9 border-background/30 bg-background/10 text-background hover:bg-background/20 hover:text-secondary"
-        />
+        <div className="absolute bottom-5 right-6 md:right-10 flex gap-2">
+          <CarouselPrevious title="Previous slide" className="static translate-y-0 h-11 w-11 rounded-md border-background/40 bg-foreground/40 text-background hover:bg-background/20 hover:text-secondary" />
+          <CarouselNext title="Next slide" className="static translate-y-0 h-11 w-11 rounded-md border-background/40 bg-foreground/40 text-background hover:bg-background/20 hover:text-secondary" />
+        </div>
       </Carousel>
 
     </section>

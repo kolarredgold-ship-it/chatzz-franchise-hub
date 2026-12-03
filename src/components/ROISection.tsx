@@ -18,21 +18,21 @@ const ROISection = () => (
     <div className="container max-w-6xl mx-auto px-4">
       <span className="eyebrow text-primary">Returns</span>
       <h2 className="h-sec leading-tight mb-8">Break-even & <span className="text-gradient">ROI</span></h2>
-      <div className="grid gap-4 sm:grid-cols-3">
+      <div className="grid gap-6 sm:grid-cols-3 border-y border-border py-6">
         {roiPoints.map((r) => (
-          <div key={r.label} className="rounded-lg bg-background border border-border p-6">
+          <div key={r.label} className="py-2 sm:px-4">
             <r.icon className="h-7 w-7 text-primary mb-4" />
             <p className="text-3xl font-extrabold text-gradient">{r.value}</p>
             <p className="mt-1 text-xs text-muted-foreground">{r.label} · {r.sub}</p>
           </div>
         ))}
       </div>
-      <div className="grid gap-4 mt-4 lg:grid-cols-3">
-        <div className="rounded-lg bg-foreground text-background p-8">
-          <span className="eyebrow text-secondary">Growth Strategy</span>
+      <div className="grid gap-8 mt-10 lg:grid-cols-3">
+        <div>
+          <span className="eyebrow">Growth Strategy</span>
           <h3 className="h-sec mb-4">Marketing Strategy</h3>
-          <p className="text-sm text-background/80">BANGARPET CHATZz marketing is visibility-led, not ad-heavy. Digital marketing is optional; foot traffic and habit formation drive most sales.</p>
-          <p className="text-sm font-medium text-secondary mt-6">Our advantage: being present exactly when hunger peaks.</p>
+          <p className="text-sm text-muted-foreground">BANGARPET CHATZz marketing is visibility-led, not ad-heavy. Digital marketing is optional; foot traffic and habit formation drive most sales.</p>
+          <p className="text-sm font-medium text-primary mt-6">Our advantage: being present exactly when hunger peaks.</p>
         </div>
         <div className="lg:col-span-2 grid sm:grid-cols-2 gap-4">
           {marketingPoints.map((m) => (

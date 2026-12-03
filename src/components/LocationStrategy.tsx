@@ -19,14 +19,14 @@ const LocationStrategy = () => (
   <section className="py-16 md:py-24 bg-background">
     <div className="container max-w-6xl mx-auto px-4">
       <span className="eyebrow text-primary">Location Economics</span>
-      <div className="grid gap-4 md:grid-cols-6">
-        <div className="md:col-span-3 rounded-lg border border-border bg-card p-8">
+      <div className="grid gap-6 md:grid-cols-6">
+        <div className="md:col-span-3 md:pr-8">
           <h2 className="h-sec leading-tight mb-4">Micro-Market <span className="text-gradient">Strategy</span></h2>
           <p className="text-muted-foreground">Profitability in the chaat business depends more on micro-location than city popularity. Correct placement directly translates into stable daily revenue.</p>
         </div>
         <div className="md:col-span-3 grid grid-cols-2 gap-4">
           {advantages.map((a) => (
-            <div key={a} className="rounded-lg bg-secondary/15 border border-secondary/40 p-4 text-sm font-semibold">{a}</div>
+            <div key={a} className="border-t-2 border-primary py-4 text-sm font-semibold">{a}</div>
           ))}
         </div>
         <h3 className="md:col-span-6 mt-4 text-sm font-bold uppercase tracking-widest text-muted-foreground">Ideal Locations</h3>
