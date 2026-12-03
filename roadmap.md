@@ -1,4 +1,5 @@
 # Tasks
+- [ ] Check the reported Index.tsx error and improve opening slideshow pacing, phone layout and navigation while preserving all models and enquiries.
 - [x] Investigate the reported App.tsx error (comparison absent in current source; preview reports build OK) and redesign homepage slides and key sections with details preserved; verify mobile/desktop navigation and existing tests.
 - [x] Complete Google ownership verification, add the property and submit the live sitemap (102 URLs, no reported errors); publishing corrected homepage information was requested with approval.
 - [x] Correct temporary-address search and social tags and verify the homepage preferred address; changes need publishing, and Techrola has no verified property for Google inspection.

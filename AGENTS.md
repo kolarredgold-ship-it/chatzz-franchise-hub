@@ -17,6 +17,7 @@
 
 ## Hero slideshow
 - Use the shared Embla carousel and its autoplay plugin for hero slides; pause on hover/focus and disable automatic motion for reduced-motion preferences to preserve accessible navigation.
+- Keep hero slides at a shared responsive height, with direct slide selectors and a pause control; exclude inactive-slide links from keyboard navigation to prevent jumps to hidden content.
 
 ## Franchise CRM
 - Store CRM leads, trainers and activities only in the connected Google Sheet; route access through the franchise-crm Edge Function to keep connector credentials server-only.

@@ -105,6 +105,36 @@
 
 /* One standard type system: every heading, label and card title comes from here. */
 @layer components {
+  .hero-shade {
+    background: linear-gradient(90deg, hsl(var(--foreground) / 0.92), hsl(var(--foreground) / 0.68) 55%, hsl(var(--foreground) / 0.3));
+  }
+  .hero-slide {
+    height: 460px;
+    padding-top: 24px;
+    padding-bottom: 76px;
+  }
+  .hero-slide-title {
+    min-height: 72px;
+    display: flex;
+    align-items: flex-end;
+  }
+  .hero-slide-description {
+    min-height: 88px;
+  }
+  @media (min-width: 768px) {
+    .hero-slide {
+      height: min(620px, calc(100svh - 120px));
+      min-height: 460px;
+      padding-top: 40px;
+      padding-bottom: 92px;
+    }
+    .hero-slide-title {
+      min-height: 120px;
+    }
+    .hero-slide-description {
+      min-height: 78px;
+    }
+  }
   /* Small uppercase label that sits above a section title */
   .eyebrow {
     @apply block mb-4 text-xs font-bold uppercase text-primary;
