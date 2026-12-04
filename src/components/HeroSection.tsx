@@ -4,6 +4,8 @@ import Autoplay from "embla-carousel-autoplay";
 import { Button } from "@/components/ui/button";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel";
 import shopMockup from "@/assets/shop-mockup.asset.json";
+import { Link } from "react-router-dom";
+import { bangarpetGuides } from "@/lib/franchise-guides";
 
 const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%20franchise.%20Please%20share%20details.";
 
@@ -14,7 +16,7 @@ const slides = [
     quote: "Be Your Own Boss. Build Your Own Future.",
     title: "Bangarpet Chatzz",
     line: "Explore a Bangarpet chats franchise with Bangarpet Chatzz — authentic chaat and pani puri recipes, business training and branding support.",
-    cta: { label: "Explore Models", href: "#models" },
+    cta: { label: "Explore Models", href: "/franchise-guides/bangarpet-chats-franchise-cost" },
   },
   {
     icon: GraduationCap,
@@ -22,7 +24,7 @@ const slides = [
     quote: "Learn Today. Build Tomorrow.",
     title: "Business Training Program",
     line: "Master authentic recipes, kitchen setup, operations, costing and hygiene — then launch under your own brand.",
-    cta: { label: "See Training Details", href: "#models" },
+    cta: { label: "See Training Details", href: "/franchise-guides/how-to-get-bangarpet-chats-franchise-online" },
   },
   {
     icon: Store,
@@ -30,7 +32,7 @@ const slides = [
     quote: "Your Dream. Our Brand.",
     title: "Franchise & Branding",
     line: "Everything in the training program, plus the right to use the Bangarpet Chatzz brand with full branding support.",
-    cta: { label: "See Franchise Details", href: "#models" },
+    cta: { label: "See Franchise Details", href: "/franchise-guides/how-to-get-bangarpet-chats-franchise" },
   },
   {
     icon: Store,
@@ -38,7 +40,7 @@ const slides = [
     quote: "Start Small. Think Big.",
     title: "Kiosk Model",
     line: "Explore a compact counter-service format for pani puri, chaats and takeaway, with indicative planning specifications.",
-    cta: { label: "See Kiosk Specs", href: "#outlet-models" },
+    cta: { label: "See Kiosk Details", href: "/franchise-guides/bangarpet-chats-franchise-price-in-karnataka" },
   },
   {
     icon: Coffee,
@@ -46,7 +48,7 @@ const slides = [
     quote: "Build Your Own Café Culture.",
     title: "Café Model",
     line: "A larger seated format with chaats, milkshakes, burgers, pizzas and sandwiches for high-street neighbourhoods.",
-    cta: { label: "See Café Specs", href: "#outlet-models" },
+    cta: { label: "See Café Details", href: "/franchise-guides/bangarpet-chats-franchise-cost-in-bangalore" },
   },
 ];
 
@@ -55,7 +57,7 @@ const HeroSection = () => {
   const [selected, setSelected] = useState(0);
   const [paused, setPaused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const autoplay = useMemo(() => Autoplay({ active: !reducedMotion, delay: 7500, stopOnInteraction: false, stopOnMouseEnter: true, stopOnFocusIn: true }), [reducedMotion]);
+  const autoplay = useMemo(() => Autoplay({ active: !reducedMotion && !paused, delay: 7500, stopOnInteraction: false, stopOnMouseEnter: true, stopOnFocusIn: true }), [reducedMotion, paused]);
 
   useEffect(() => {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -84,7 +86,7 @@ const HeroSection = () => {
   }, [api, autoplay, paused, reducedMotion]);
 
   return (
-    <section className="hero-slideshow relative overflow-hidden bg-foreground">
+    <><section className="hero-slideshow relative overflow-hidden bg-foreground">
       <div className="absolute inset-0">
         <img
           src={shopMockup.url}
@@ -122,7 +124,7 @@ const HeroSection = () => {
                 </p>
                 <div className="grid grid-cols-2 sm:flex w-full sm:w-auto gap-3">
                   <Button asChild size="lg" className="h-12 text-xs md:text-sm px-3 md:px-5 rounded-md whitespace-normal">
-                    <a href={slide.cta.href} tabIndex={selected === index ? 0 : -1}>{slide.cta.label} <ArrowRight className="h-4 w-4" /></a>
+                    <Link to={slide.cta.href} tabIndex={selected === index ? 0 : -1}>{slide.cta.label} <ArrowRight className="h-4 w-4" /></Link>
                   </Button>
                   <Button asChild size="lg" className="h-12 text-xs md:text-sm px-3 md:px-5 rounded-md bg-background text-foreground hover:bg-background/90 whitespace-normal">
                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" tabIndex={selected === index ? 0 : -1}>
@@ -154,6 +156,14 @@ const HeroSection = () => {
       </Carousel>
 
     </section>
+    <nav className="border-b border-border bg-background" aria-label="Bangarpet chats franchise answers">
+      <div className="container max-w-6xl mx-auto px-6 md:px-10 py-6">
+        <h2 className="h-card mb-4">Bangarpet chats franchise: your questions answered</h2>
+        <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+          {bangarpetGuides.map(guide => <li key={guide.slug}><Link to={`/franchise-guides/${guide.slug}`} className="flex items-start gap-2 text-sm text-muted-foreground hover:text-primary"><ArrowRight className="mt-1 h-4 w-4 shrink-0 text-primary" /><span>{guide.title}</span></Link></li>)}
+        </ul>
+      </div>
+    </nav></>
   );
 };
 

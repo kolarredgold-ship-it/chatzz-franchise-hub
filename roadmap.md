@@ -1,5 +1,5 @@
 # Tasks
-- [ ] Check the reported Index.tsx error and improve opening slideshow pacing, phone layout and navigation while preserving all models and enquiries.
+- [x] Check the reported Index.tsx error (not present in current source; build and runtime checks pass) and improve slideshow pacing, stable phone layout, direct navigation and pause control with all models and enquiries preserved.
 - [x] Investigate the reported App.tsx error (comparison absent in current source; preview reports build OK) and redesign homepage slides and key sections with details preserved; verify mobile/desktop navigation and existing tests.
 - [x] Complete Google ownership verification, add the property and submit the live sitemap (102 URLs, no reported errors); publishing corrected homepage information was requested with approval.
 - [x] Correct temporary-address search and social tags and verify the homepage preferred address; changes need publishing, and Techrola has no verified property for Google inspection.
@@ -15,4 +15,4 @@
 - [x] Link all 100 guide pages in the footer.
 - [x] Redesign the footer with a professional, structured layout.
 - [ ] Replace the site logo with the user's uploaded logo in header, footer and browser tab icon.
-- [ ] Use the user's supplied SEO home page titles: set home page SEO metadata and build SEO pages for those titles.
+- [ ] Build the 11 supplied Bangarpet chats search pages, including franchise cost and profit margin, and link them from the hero, directory, footer and sitemap.
