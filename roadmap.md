@@ -1,4 +1,5 @@
 # Tasks
+- [ ] Add agent integrations for public franchise guides and outlet options, plus matching browser tools; hold server access configuration until the user chooses public or OAuth.
 - [x] Check the reported Index.tsx error (not present in current source; build and runtime checks pass) and improve slideshow pacing, stable phone layout, direct navigation and pause control with all models and enquiries preserved.
 - [x] Investigate the reported App.tsx error (comparison absent in current source; preview reports build OK) and redesign homepage slides and key sections with details preserved; verify mobile/desktop navigation and existing tests.
 - [x] Complete Google ownership verification, add the property and submit the live sitemap (102 URLs, no reported errors); publishing corrected homepage information was requested with approval.
