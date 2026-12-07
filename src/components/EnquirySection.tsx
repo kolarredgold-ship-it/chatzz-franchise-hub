@@ -25,14 +25,14 @@ const EnquirySection = () => {
   };
 
   return (
-    <section id="enquiry" className="py-16 md:py-24 bg-gradient-to-b from-card to-background">
-      <div className="container max-w-xl mx-auto px-4">
-        <h2 className="h-sec text-center mb-4">
+    <section id="enquiry" className="py-16 md:py-24 bg-card">
+      <div className="container max-w-6xl mx-auto px-4 enquiry-layout">
+        <h2 className="h-sec mb-4">
           Get <span className="text-gradient">Started</span>
         </h2>
-        <p className="text-center text-muted-foreground mb-10">Fill in your details and we'll reach out!</p>
+        <p className="text-muted-foreground mb-10">Fill in your details and we'll reach out!</p>
 
-        <form onSubmit={handleSubmit} className="space-y-5 bg-background rounded-2xl border border-border p-6 md:p-8 shadow-lg">
+        <form onSubmit={handleSubmit} className="space-y-5 enquiry-form">
           <div>
             <Label htmlFor="name">Name</Label>
             <Input id="name" placeholder="Your full name" value={name} onChange={(e) => setName(e.target.value)} />
@@ -56,7 +56,7 @@ const EnquirySection = () => {
               </SelectContent>
             </Select>
           </div>
-          <Button type="submit" size="lg" className="w-full text-base shadow-lg shadow-primary/30">
+          <Button type="submit" size="lg" className="w-full text-base">
             <Send className="mr-2 h-5 w-5" /> Submit via WhatsApp
           </Button>
         </form>
@@ -65,7 +65,7 @@ const EnquirySection = () => {
           <Button asChild variant="outline" size="lg">
             <a href="tel:9738959525"><Phone className="mr-2 h-5 w-5" /> Call Now</a>
           </Button>
-          <Button asChild variant="outline" size="lg" className="border-green-600 text-green-700 hover:bg-green-50">
+          <Button asChild variant="outline" size="lg" className="border-brand text-brand hover:bg-brand/10">
             <a href="https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20Bangarpet%20ChatzZ%20franchise." target="_blank" rel="noopener noreferrer">
               <MessageCircle className="mr-2 h-5 w-5" /> WhatsApp Chat
             </a>

@@ -17,18 +17,18 @@ const ourEdge = [
 const CompetitiveEdge = () => (
   <section className="py-20 md:py-32 bg-card">
     <div className="container max-w-5xl mx-auto px-4">
-      <div className="text-center mb-16">
+      <div className="mb-10 max-w-2xl">
         <span className="eyebrow text-primary">Brand Positioning</span>
         <h2 className="h-sec mb-4">
           Competitive <span className="text-gradient">Landscape</span>
         </h2>
-        <p className="text-muted-foreground max-w-2xl mx-auto">
+        <p className="text-muted-foreground max-w-2xl">
           The street chaat market is crowded but largely unorganized. We attract customers who already love chaat—but want trust, consistency, and speed.
         </p>
       </div>
 
       <div className="grid md:grid-cols-2 gap-8">
-        <div className="rounded-2xl border-2 border-border bg-background p-8">
+        <div className="rounded-lg border-2 border-border bg-background p-8">
           <h3 className="h-card mb-6 text-muted-foreground">
             Most Competitors
           </h3>
@@ -42,7 +42,7 @@ const CompetitiveEdge = () => (
           </div>
         </div>
 
-        <div className="rounded-2xl border-2 border-primary bg-gradient-to-b from-primary/5 to-background p-8 shadow-xl shadow-primary/10">
+        <div className="rounded-lg border-2 border-primary bg-background p-8">
           <h3 className="h-card mb-6 text-gradient">
             BANGARPET CHATZz
           </h3>

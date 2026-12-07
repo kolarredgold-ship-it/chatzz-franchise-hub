@@ -45,12 +45,12 @@ const Footer = () => (
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">
-          <Button asChild size="lg" className="rounded-full">
+          <Button asChild size="lg" className="rounded-md">
             <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
               <MessageCircle className="mr-2 h-5 w-5" /> WhatsApp us
             </a>
           </Button>
-          <Button asChild size="lg" variant="outline" className="rounded-full border-background/25 bg-background/10 text-background hover:bg-background/20 hover:text-background">
+          <Button asChild size="lg" variant="outline" className="rounded-md border-background/25 bg-background/10 text-background hover:bg-background/20 hover:text-background">
             <a href="tel:9738959525">
               <Phone className="mr-2 h-5 w-5" /> 9738959525
             </a>
@@ -62,7 +62,7 @@ const Footer = () => (
     <div className="container max-w-6xl mx-auto px-4 py-14">
       <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Link to="/" className="inline-block rounded-xl bg-background px-4 py-2">
+          <Link to="/" className="inline-block rounded-lg bg-background px-4 py-2">
             <img src={logo.url} alt="Bangarpet Chatzz" className="h-12 w-auto" />
           </Link>
           <p className="mt-4 max-w-sm text-sm text-background/70">
@@ -90,10 +90,10 @@ const Footer = () => (
             </div>
           </dl>
           <div className="mt-6 flex items-center gap-3">
-            <a href="#" aria-label="Instagram" className="w-9 h-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-background/20 transition-colors">
+            <a href="#" aria-label="Instagram" className="w-9 h-9 rounded-md bg-background/10 flex items-center justify-center hover:bg-background/20 transition-colors">
               <Instagram className="h-4 w-4" />
             </a>
-            <a href="#" aria-label="Facebook" className="w-9 h-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-background/20 transition-colors">
+            <a href="#" aria-label="Facebook" className="w-9 h-9 rounded-md bg-background/10 flex items-center justify-center hover:bg-background/20 transition-colors">
               <Facebook className="h-4 w-4" />
             </a>
           </div>
@@ -142,7 +142,7 @@ const Footer = () => (
         </div>
       </div>
 
-      <section className="mt-14 rounded-xl border border-background/10 bg-background/5 p-6 md:p-8" aria-labelledby="footer-guides-heading">
+      <section className="mt-14 border-y border-background/15 py-8" aria-labelledby="footer-guides-heading">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 id="footer-guides-heading" className="eyebrow text-secondary">Franchise guides</h2>
@@ -150,7 +150,7 @@ const Footer = () => (
               Every comparison, investment and location guide we publish — {franchiseGuides.length} in total.
             </p>
           </div>
-          <Button asChild variant="outline" size="sm" className="shrink-0 rounded-full border-background/25 bg-background/10 text-background hover:bg-background/20 hover:text-background">
+          <Button asChild variant="outline" size="sm" className="shrink-0 rounded-md border-background/25 bg-background/10 text-background hover:bg-background/20 hover:text-background">
             <Link to="/franchise-guides">
               View all guides <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
@@ -163,7 +163,7 @@ const Footer = () => (
               <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-bold transition-colors hover:text-secondary [&::-webkit-details-marker]:hidden">
                 <span className="flex items-center gap-3">
                   {group.category}
-                  <span className="rounded-full bg-background/10 px-2 py-0.5 text-xs font-medium text-background/70">
+                  <span className="rounded-md bg-background/10 px-2 py-0.5 text-xs font-medium text-background/70">
                     {group.guides.length}
                   </span>
                 </span>

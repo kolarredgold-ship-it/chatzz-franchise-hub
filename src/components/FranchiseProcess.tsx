@@ -11,31 +11,31 @@ const steps = [
 ];
 
 const FranchiseProcess = () => (
-  <section className="py-20 md:py-32 bg-accent">
-    <div className="container max-w-4xl mx-auto px-4">
-      <div className="text-center mb-14">
+  <section className="py-16 md:py-24 bg-brand">
+    <div className="container max-w-6xl mx-auto px-4">
+      <div className="mb-10 max-w-2xl">
         <span className="eyebrow text-secondary">How It Works</span>
-        <h2 className="h-sec text-accent-foreground mb-4">
+        <h2 className="h-sec text-brand-foreground mb-4">
           Franchise <span className="text-secondary">Process</span>
         </h2>
-        <p className="text-accent-foreground/70 max-w-xl mx-auto">
+        <p className="text-brand-foreground/70 max-w-xl">
           A clear, step-by-step onboarding — the same for both Model 1 and Model 2.
         </p>
       </div>
 
-      <div className="bg-background rounded-3xl p-6 md:p-10 shadow-2xl">
-        <ol className="relative space-y-5">
+      <div>
+        <ol className="grid gap-x-10 gap-y-6 md:grid-cols-2">
           {steps.map((s, i) => (
-            <li key={i} className="flex items-center gap-4 md:gap-6 group">
+            <li key={i} className="flex items-start gap-4 py-5 border-t border-brand-foreground/20">
               <div className="shrink-0 relative">
-                <div className="w-11 h-11 md:w-12 md:h-12 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-extrabold text-lg shadow-md">
+                <div className="w-11 h-11 rounded-md bg-brand-foreground/10 text-secondary flex items-center justify-center font-extrabold text-lg">
                   {i + 1}
                 </div>
               </div>
-              <div className="flex-1 flex items-center justify-between gap-4 pb-5 border-b border-dashed border-border last:border-none last:pb-0">
-                <p className="text-sm md:text-base font-medium text-foreground">{s.text}</p>
-                <div className="shrink-0 w-10 h-10 rounded-lg bg-muted flex items-center justify-center">
-                  <s.icon className="h-5 w-5 text-accent" />
+              <div className="flex-1 flex items-start justify-between gap-4">
+                <p className="text-sm md:text-base font-medium text-brand-foreground">{s.text}</p>
+                <div className="shrink-0 w-10 h-10 rounded-md bg-brand-foreground/10 flex items-center justify-center">
+                  <s.icon className="h-5 w-5 text-secondary" />
                 </div>
               </div>
             </li>

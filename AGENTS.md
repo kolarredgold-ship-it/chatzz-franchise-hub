@@ -37,3 +37,6 @@
 
 ## Authentication emails
 - Use the managed email SDK in the scaffolded auth-email-hook; do not add email queues or cron infrastructure because this project uses platform-managed sending.
+
+## Homepage presentation
+- Scope cross-section homepage presentation under `.homepage` and use semantic brand tokens so redesigns do not alter private workspace or research-page layouts.

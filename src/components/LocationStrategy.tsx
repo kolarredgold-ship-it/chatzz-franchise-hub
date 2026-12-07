@@ -29,7 +29,7 @@ const LocationStrategy = () => (
             <div key={a} className="border-t-2 border-primary py-4 text-sm font-semibold">{a}</div>
           ))}
         </div>
-        <h3 className="md:col-span-6 mt-4 text-sm font-bold uppercase tracking-widest text-muted-foreground">Ideal Locations</h3>
+        <h3 className="md:col-span-6 mt-4 text-sm font-bold uppercase  text-muted-foreground">Ideal Locations</h3>
         {locations.map((loc, i) => (
           <div key={loc.label} className={`${i < 2 ? "md:col-span-3" : "md:col-span-2"} flex items-center gap-4 p-5 rounded-lg bg-card border border-border hover:border-primary/40 transition-colors`}>
             <loc.icon className="h-6 w-6 text-primary shrink-0" />

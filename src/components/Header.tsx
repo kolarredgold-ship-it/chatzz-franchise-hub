@@ -18,12 +18,13 @@ const Header = () => {
 
   return (
     <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
-      <div className="container max-w-7xl px-5 md:px-8 flex items-center justify-between h-16 md:h-20">
-        <a href="#" className="flex items-center">
-          <img src={logo.url} alt="Bangarpet Chatzz" className="h-11 md:h-14 w-auto" />
+      <div className="container max-w-6xl px-5 md:px-8 flex items-center justify-between h-16 md:h-20">
+        <a href="#" className="flex items-center gap-5" aria-label="Bangarpet Chatzz home">
+          <img src={logo.url} alt="Bangarpet Chatzz" className="h-10 md:h-12 w-auto" />
+          <span className="hidden xl:block border-l border-border pl-5 text-xs font-medium text-muted-foreground">Franchise &amp; training<br />Karnataka, India</span>
         </a>
 
-        <nav className="hidden lg:flex items-center gap-6" aria-label="Main navigation">
+        <nav className="hidden lg:flex items-center gap-5" aria-label="Main navigation">
           {navLinks.map((l) => (
             <a key={l.href} href={l.href} className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
               {l.label}

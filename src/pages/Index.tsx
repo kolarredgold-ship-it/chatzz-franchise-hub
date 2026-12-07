@@ -21,7 +21,7 @@ import Footer from "@/components/Footer";
 import { PageHead } from "@/components/PageHead";
 
 const Index = () => (
-  <div className="min-h-screen">
+  <div className="homepage min-h-screen">
     <PageHead title="Bangarpet Chatzz – Franchise & Training (bangarpet chats)" description="Explore Bangarpet chats and chaats franchise options with Bangarpet Chatzz in Karnataka: training, branding, ₹15 lakh café total investment. Enquire on WhatsApp." path="/" />
     <Header />
     <main>

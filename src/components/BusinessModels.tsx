@@ -64,27 +64,24 @@ const BusinessModels = () => (
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid md:grid-cols-2 gap-6 lg:gap-10">
         {models.map((m) => (
           <div
             key={m.title}
             className={`relative rounded-lg border p-6 md:p-8 flex flex-col ${
               m.highlight
-                ? "border-primary bg-background"
+                ? "border-brand bg-card"
                 : "border-border bg-card"
             }`}
           >
             {/* Model tag */}
-            <div className="flex justify-start mb-5">
+            <div className="flex items-center justify-between mb-5">
               <span className="text-xs font-bold uppercase text-primary">
                 {m.tag}
               </span>
+              <m.icon className="h-6 w-6 text-brand" aria-hidden="true" />
             </div>
 
-            {/* Icon */}
-            <div className="w-12 h-12 mb-5 rounded-md bg-primary/10 flex items-center justify-center">
-              <m.icon className="h-6 w-6 text-primary" />
-            </div>
 
             <h3 className="text-xl md:text-2xl font-extrabold mb-5 text-foreground leading-tight min-h-16">
               {m.title}
@@ -163,11 +160,11 @@ const BusinessModels = () => (
         </div>
         <p className="mt-6 text-sm text-muted-foreground">The amounts above are total investments, not setup-only costs. Space, staffing, menu and equipment are suggested planning specifications, not guaranteed package inclusions. Confirm the itemised scope, premises costs, working capital and recurring brand terms with our team before payment. These are outlet formats, distinct from the training and brand-association program fees above.</p>
       </div>
-      <div className="mt-12 py-8 border-y border-border bg-primary text-center">
-        <p className="text-sm font-bold uppercase text-primary-foreground/90 mb-2">
+      <div className="mt-12 px-4 py-8 border-y border-border bg-brand text-center">
+        <p className="text-sm font-bold uppercase text-brand-foreground/90 mb-2">
           For Complete Details, Call or WhatsApp
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-primary-foreground">
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-brand-foreground">
           <a href="tel:7899666679" className="text-xl md:text-2xl font-extrabold hover:underline">
             7899666679
           </a>

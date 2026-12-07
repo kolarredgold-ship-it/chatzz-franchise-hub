@@ -1,4 +1,5 @@
 # Tasks
+- [x] Complete a homepage-wide redesign with existing data and colours; currentUser reference absent, preview build OK, 15 tests passed and slides/navigation/WhatsApp enquiry verified at phone, tablet and desktop sizes.
 - [x] Redesign the homepage with existing colours and content; guard the startup container and verify desktop/mobile navigation (16 tests and phone/tablet/desktop checks passed).
 - [x] Remove Kiosk from slides, program listings, enquiries and search content; preserve historical staff choices and verify remaining options (24 rule tests and mobile/desktop checks passed).
 - [ ] Deploy updated advisor rules excluding Kiosk (blocked: Lovable Cloud is paused; owner must request resumption before deployment).

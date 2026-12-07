@@ -16,7 +16,7 @@ const AboutSection = () => (
           <h2 className="h-sec leading-tight">Bangarpet Chats Franchise with <span className="text-primary">Bangarpet Chatzz</span></h2>
           <p className="mt-6 text-sm text-muted-foreground">Our franchise model is structured, repeatable, and location-optimized, making it ideal for both first-time entrepreneurs and experienced food business operators.</p>
         </div>
-        <div className="space-y-6 md:col-span-7 md:border-l border-border md:pl-10 md:pt-8">
+        <div className="space-y-6 md:col-span-7 md:pl-10 md:pt-8">
         <p className="text-base leading-relaxed text-muted-foreground">
           Looking for a Bangarpet chats franchise in Karnataka? Bangarpet Chatzz brings traditional Bangarpet-style chaats and pani puri together with business training and franchise branding options. Our focus is speed, hygiene, and consistency in high-footfall urban locations.
         </p>
@@ -28,7 +28,7 @@ const AboutSection = () => (
       <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 mt-12 py-8 border-y border-border">
         {highlights.map((h) => (
           <div key={h.label} className="flex items-center gap-3">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary/10"><h.icon className="h-5 w-5 text-primary" /></span>
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-brand/10"><h.icon className="h-5 w-5 text-brand" /></span>
             <span className="text-sm font-bold">{h.label}</span>
           </div>
         ))}

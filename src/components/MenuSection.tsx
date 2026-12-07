@@ -69,18 +69,19 @@ const menuCategories = [
 const MenuSection = () => (
   <section id="menu" className="py-16 md:py-24 bg-card">
     <div className="container max-w-6xl mx-auto px-4">
-      <h2 className="h-sec text-center mb-4">
+      <span className="eyebrow">The flavours</span>
+      <h2 className="h-sec mb-4">
         Our <span className="text-gradient">Menu</span>
       </h2>
-      <p className="text-center text-muted-foreground mb-10">A feast of flavors waiting for your franchise!</p>
+      <p className="text-muted-foreground mb-10">A feast of flavors waiting for your franchise!</p>
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {menuCategories.map((cat) => (
-          <div key={cat.name} className="rounded-xl border border-border bg-background p-5 shadow-sm hover:shadow-md transition-shadow">
-            <h4 className="h-card mb-3">{cat.name}</h4>
-            <ul className="space-y-2">
+          <div key={cat.name} className="rounded-lg border border-border bg-background p-6">
+            <h4 className="h-card mb-3 pb-4 border-b border-border">{cat.name}</h4>
+            <ul className="divide-y divide-border">
               {cat.items.map((item) => (
-                <li key={item.name} className="flex items-start justify-between gap-2 text-sm">
+                <li key={item.name} className="flex items-start justify-between gap-2 py-2.5 text-sm">
                   <span className="flex min-w-0 flex-wrap items-center gap-2">
                     {item.name}
                     {BEST_SELLERS.includes(item.name) && (
