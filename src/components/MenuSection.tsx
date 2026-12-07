@@ -1,3 +1,4 @@
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
 
 const BEST_SELLERS = ["Masala Puri", "Sev Puri", "Spicy Dahi Boondi", "Sprouts Bhel"];
@@ -75,10 +76,11 @@ const MenuSection = () => (
       </h2>
       <p className="text-muted-foreground mb-10">A customisable menu of Bangarpet favourites and café classics.</p>
 
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <Accordion type="multiple" className="grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3">
         {menuCategories.map((cat) => (
-          <div key={cat.name} className="rounded-lg border border-border bg-background p-6">
-            <h4 className="h-card mb-3 pb-4 border-b border-border">{cat.name}</h4>
+          <AccordionItem key={cat.name} value={cat.name} className="rounded-lg border border-border bg-background px-5">
+            <AccordionTrigger className="min-h-16 gap-3 text-left font-extrabold hover:no-underline">{cat.name}</AccordionTrigger>
+            <AccordionContent>
             <ul className="divide-y divide-border">
               {cat.items.map((item) => (
                 <li key={item.name} className="flex items-start justify-between gap-2 py-2.5 text-sm">
@@ -91,9 +93,10 @@ const MenuSection = () => (
                 </li>
               ))}
             </ul>
-          </div>
+            </AccordionContent>
+          </AccordionItem>
         ))}
-      </div>
+      </Accordion>
 
       <p className="text-sm text-muted-foreground text-center mt-10 max-w-2xl mx-auto">
         Our menu is customisable to suit your outlet and local preferences. Ask our team about the chaat, milkshake, burger, pizza and sandwich varieties available for your location.

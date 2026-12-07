@@ -16,7 +16,7 @@ const advantages = [
 ];
 
 const LocationStrategy = () => (
-  <section className="py-16 md:py-24 bg-background">
+  <section id="location-strategy" className="py-16 md:py-24 bg-background">
     <div className="container max-w-6xl mx-auto px-4">
       <span className="eyebrow text-primary">Location Economics</span>
       <div className="grid gap-6 md:grid-cols-6">
@@ -30,12 +30,14 @@ const LocationStrategy = () => (
           ))}
         </div>
         <h3 className="md:col-span-6 mt-4 text-sm font-bold uppercase  text-muted-foreground">Ideal Locations</h3>
-        {locations.map((loc, i) => (
-          <div key={loc.label} className={`${i < 2 ? "md:col-span-3" : "md:col-span-2"} flex items-center gap-4 p-5 rounded-lg bg-card border border-border hover:border-primary/40 transition-colors`}>
-            <loc.icon className="h-6 w-6 text-primary shrink-0" />
-            <span className="font-semibold text-sm">{loc.label}</span>
-          </div>
-        ))}
+        <div className="md:col-span-6 grid grid-cols-2 gap-4 lg:grid-cols-5">
+          {locations.map(loc => (
+            <div key={loc.label} className="flex min-w-0 flex-col items-start gap-4 p-4 md:p-5 rounded-lg bg-card border border-border">
+              <loc.icon className="h-6 w-6 text-primary shrink-0" aria-hidden="true" />
+              <span className="font-semibold text-sm break-words">{loc.label}</span>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   </section>
