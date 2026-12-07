@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { blankLead, dueFollowUp, locationReports, whatsappLink } from './crm';
+import { blankLead, dueFollowUp, leadModelChoices, locationReports, whatsappLink } from './crm';
 describe('CRM follow-up rules', () => {
+  it('excludes kiosk for new leads while preserving a historical lead model', () => {
+    expect(leadModelChoices(blankLead())).toEqual(['Training', 'Franchise & Branding', 'Café']);
+    expect(leadModelChoices({ id: 'existing-lead', model: 'Kiosk' })).toEqual(['Training', 'Franchise & Branding', 'Café', 'Kiosk']);
+  });
   it('includes overdue and today follow-ups but excludes closed leads', () => {
     const lead = { ...blankLead(), nextFollowUp: '2026-11-12' };
     expect(dueFollowUp(lead, '2026-11-12')).toBe(true);

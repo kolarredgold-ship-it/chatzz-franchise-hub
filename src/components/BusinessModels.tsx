@@ -148,17 +148,17 @@ const BusinessModels = () => (
       {/* Contact banner */}
       <div id="outlet-models" className="scroll-mt-20 mt-20">
         <span className="eyebrow">Outlet formats</span>
-        <h2 className="h-sec mb-4">Kiosk or <span className="text-gradient">Café</span></h2>
+        <h2 className="h-sec mb-4"><span className="text-gradient">Café</span> Model</h2>
         <p className="max-w-2xl mb-8 text-muted-foreground">Total investment options for your Bangarpet Chatzz outlet. Suggested specifications below are indicative and subject to location and final approval.</p>
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 max-w-3xl">
           {outletModels.map(m => <article key={m.id} className="flex min-w-0 flex-col rounded-lg border border-border bg-card p-6 md:p-8">
-            <div className="mb-5 flex items-center gap-3 text-primary">{m.id === "kiosk" ? <Store className="h-7 w-7" /> : <Coffee className="h-7 w-7" />}<h3 className="text-2xl font-extrabold">{m.title}</h3></div>
+            <div className="mb-5 flex items-center gap-3 text-primary"><Coffee className="h-7 w-7" /><h3 className="text-2xl font-extrabold">{m.title}</h3></div>
             <p className="text-3xl font-extrabold text-accent">₹{m.investment.toLocaleString("en-IN")}</p>
             <p className="mt-1 text-sm font-medium text-muted-foreground">Total investment</p>
             <p className="my-5 text-sm">{m.description}</p>
             <h4 className="h-card mb-3">Indicative specifications</h4>
             <dl className="mb-6 flex-1 divide-y divide-border">{m.specifications.map(spec => <div key={spec.label} className="py-3"><dt className="text-xs font-semibold uppercase text-muted-foreground">{spec.label}</dt><dd className="mt-1 text-sm">{spec.value}</dd></div>)}</dl>
-            <Button asChild size="lg" className="w-full"><a href={outletEnquiry(m.title, m.investment)} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Enquire about {m.id === "kiosk" ? "kiosk" : "café"}</a></Button>
+            <Button asChild size="lg" className="w-full"><a href={outletEnquiry(m.title, m.investment)} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Enquire about café</a></Button>
           </article>)}
         </div>
         <p className="mt-6 text-sm text-muted-foreground">The amounts above are total investments, not setup-only costs. Space, staffing, menu and equipment are suggested planning specifications, not guaranteed package inclusions. Confirm the itemised scope, premises costs, working capital and recurring brand terms with our team before payment. These are outlet formats, distinct from the training and brand-association program fees above.</p>

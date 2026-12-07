@@ -5,9 +5,12 @@ import { z } from 'zod';
 export const ADMIN_PATH = '/operations/franchise-7c92b4e6a183';
 export const SHEET_URL = 'https://docs.google.com/spreadsheets/d/13zaDih7d1OJyxNubv_JWMe5JXYvzphl7YlOfZW73k4w/edit';
 export const statuses = ['New', 'Contacted', 'Interested', 'Training', 'Converted', 'Lost'] as const;
-export const models = ['Training', 'Franchise & Branding', 'Kiosk', 'Café'] as const;
+export const models = ['Training', 'Franchise & Branding', 'Café'] as const;
 export const trainingStatuses = ['Not scheduled', 'Scheduled', 'In progress', 'Completed'] as const;
 export type Lead = { id: string; name: string; phone: string; city: string; area: string; model: string; budget: string; status: string; nextFollowUp: string; trainerId: string; trainingStart: string; trainingEnd: string; trainingStatus: string; trainingNotes: string; createdAt: string };
+export function leadModelChoices(lead: Pick<Lead, 'id' | 'model'>): readonly string[] {
+  return lead.id && !models.some(model => model === lead.model) ? [...models, lead.model] : models;
+}
 export type Trainer = { id: string; name: string; phone: string; city: string; specialty: string };
 export type Activity = { id: string; leadId: string; type: string; note: string; createdAt: string; staffId: string };
 export type CrmData = { leads: Lead[]; trainers: Trainer[]; activity: Activity[] };

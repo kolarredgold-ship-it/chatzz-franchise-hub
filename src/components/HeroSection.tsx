@@ -35,14 +35,6 @@ const slides = [
     cta: { label: "See Franchise Details", href: "/franchise-guides/how-to-get-bangarpet-chats-franchise" },
   },
   {
-    icon: Store,
-    badge: "Outlet Format · Kiosk",
-    quote: "Start Small. Think Big.",
-    title: "Kiosk Model",
-    line: "Explore a compact counter-service format for pani puri, chaats and takeaway, with indicative planning specifications.",
-    cta: { label: "See Kiosk Details", href: "/franchise-guides/bangarpet-chats-franchise-price-in-karnataka" },
-  },
-  {
     icon: Coffee,
     badge: "Outlet Format · Café",
     quote: "Build Your Own Café Culture.",

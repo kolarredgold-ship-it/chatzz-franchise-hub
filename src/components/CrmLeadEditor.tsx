@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Lead, Trainer, Activity, models, statuses, trainingStatuses, crmRequest, whatsappLink } from '@/lib/crm';
+import { Lead, Trainer, Activity, leadModelChoices, statuses, trainingStatuses, crmRequest, whatsappLink } from '@/lib/crm';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -32,7 +32,7 @@ export function CrmLeadEditor({ lead, trainers, activity, close, refresh }: { le
   const select = (key: keyof Lead, label: string, values: readonly string[]) => <div><Label htmlFor={`lead-${key}`}>{label}</Label><select id={`lead-${key}`} className={selectClass} value={draft[key]} onChange={e => update(key, e.target.value)}>{values.map(v => <option key={v}>{v}</option>)}</select></div>;
   return <Dialog open onOpenChange={open => { if (!open) close(); }}><DialogContent className="max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto"><DialogHeader><DialogTitle className="font-extrabold">{lead.id ? lead.name : 'Add lead'}</DialogTitle><DialogDescription>{lead.id ? `${lead.city} · ${lead.model}` : 'Franchise enquiry'}</DialogDescription></DialogHeader>
     <form onSubmit={save} className="space-y-5">
-      <div className="grid gap-4 sm:grid-cols-2">{field('name','Full name','text',true)}{field('phone','Mobile number','tel',true)}{field('city','City','text',true)}{field('area','Area')}{select('model','Interested model',models)}{field('budget','Budget (₹)','number')}{select('status','Lead status',statuses)}{field('nextFollowUp','Next follow-up','date')}</div>
+      <div className="grid gap-4 sm:grid-cols-2">{field('name','Full name','text',true)}{field('phone','Mobile number','tel',true)}{field('city','City','text',true)}{field('area','Area')}{select('model','Interested model',leadModelChoices(lead))}{field('budget','Budget (₹)','number')}{select('status','Lead status',statuses)}{field('nextFollowUp','Next follow-up','date')}</div>
       <div className="border-t pt-4"><h3 className="h-card mb-3">Trainer & training</h3><div className="grid gap-4 sm:grid-cols-2"><div><Label htmlFor="lead-trainer">Assigned trainer</Label><select id="lead-trainer" className={selectClass} value={draft.trainerId} onChange={e => update('trainerId', e.target.value)}><option value="">Unassigned</option>{trainers.map(t => <option key={t.id} value={t.id}>{t.name} · {t.city}</option>)}</select></div>{select('trainingStatus','Training status',trainingStatuses)}{field('trainingStart','Start date','date')}{field('trainingEnd','End date','date')}</div><Label htmlFor="training-notes">Training details / modules</Label><Textarea id="training-notes" value={draft.trainingNotes} onChange={e => update('trainingNotes', e.target.value)} /></div>
       {error && <p role="alert" className="text-sm text-destructive">{error}</p>}<Button disabled={busy} type="submit"><Save />{busy ? 'Saving…' : 'Save lead'}</Button>
     </form>

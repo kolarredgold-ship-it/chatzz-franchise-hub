@@ -1,4 +1,6 @@
 # Tasks
+- [x] Remove Kiosk from slides, program listings, enquiries and search content; preserve historical staff choices and verify remaining options (24 rule tests and mobile/desktop checks passed).
+- [ ] Deploy updated advisor rules excluding Kiosk (blocked: Lovable Cloud is paused; owner must request resumption before deployment).
 - [ ] Add agent integrations for public franchise guides and outlet options, plus matching browser tools; hold server access configuration until the user chooses public or OAuth.
 - [x] Check the reported Index.tsx error (not present in current source; build and runtime checks pass) and improve slideshow pacing, stable phone layout, direct navigation and pause control with all models and enquiries preserved.
 - [x] Investigate the reported App.tsx error (comparison absent in current source; preview reports build OK) and redesign homepage slides and key sections with details preserved; verify mobile/desktop navigation and existing tests.
