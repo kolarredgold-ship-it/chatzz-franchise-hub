@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { Sparkles, Clock, Heart, Coins } from "lucide-react";
 
 const values = [
@@ -20,7 +21,7 @@ const ConsumerInsights = () => (
         </p>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <SlidingGrid label="customer expectations" columns={4}>
         {values.map((v) => (
           <div key={v.title} className="group p-6 rounded-lg border border-border bg-card hover:border-primary/40 transition-all text-center">
             <div className="w-14 h-14 mx-auto mb-4 rounded-md bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -30,7 +31,7 @@ const ConsumerInsights = () => (
             <p className="text-xs text-muted-foreground">{v.desc}</p>
           </div>
         ))}
-      </div>
+      </SlidingGrid>
     </div>
   </section>
 );

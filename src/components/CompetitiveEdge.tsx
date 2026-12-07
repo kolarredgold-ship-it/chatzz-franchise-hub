@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { XCircle, CheckCircle } from "lucide-react";
 
 const competitors = [
@@ -27,7 +28,7 @@ const CompetitiveEdge = () => (
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-8">
+      <SlidingGrid label="brand comparison" columns={2}>
         <div className="rounded-lg border-2 border-border bg-background p-8">
           <h3 className="h-card mb-6 text-muted-foreground">
             Most Competitors
@@ -55,7 +56,7 @@ const CompetitiveEdge = () => (
             ))}
           </div>
         </div>
-      </div>
+      </SlidingGrid>
     </div>
   </section>
 );

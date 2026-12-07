@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { Star, Ban, Settings, TrendingUp, Maximize2, MapPin } from "lucide-react";
 
 const points = [
@@ -19,7 +20,7 @@ const WhyChoose = () => (
         </h2>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <SlidingGrid label="brand advantages">
         {points.map((p) => (
           <div key={p.title} className="group flex gap-4 p-6 rounded-lg bg-card border border-border hover:border-primary/40 transition-all">
             <div className="shrink-0 w-12 h-12 rounded-md bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -31,7 +32,7 @@ const WhyChoose = () => (
             </div>
           </div>
         ))}
-      </div>
+      </SlidingGrid>
     </div>
   </section>
 );

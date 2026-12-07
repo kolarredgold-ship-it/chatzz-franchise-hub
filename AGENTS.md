@@ -42,3 +42,5 @@
 - Scope cross-section homepage presentation under `.homepage` and use semantic brand tokens so redesigns do not alter private workspace or research-page layouts.
 
 - Use the shared accordion for expandable menu categories and manual Embla navigation for outlet comparisons; keep actual outlet photos distinct from mockups and avoid automatic motion outside the hero.
+
+- Use SlidingGrid for section content browsing; keep enquiry and advisor forms outside sliding panels so input and live results remain usable.

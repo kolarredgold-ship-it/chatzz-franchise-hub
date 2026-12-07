@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { Check, GraduationCap, Store, Coffee, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { outletModels, outletEnquiry } from "@/lib/outlet-models";
@@ -64,7 +65,7 @@ const BusinessModels = () => (
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6 lg:gap-10">
+      <SlidingGrid label="business models" columns={2}>
         {models.map((m) => (
           <div
             key={m.title}
@@ -140,7 +141,7 @@ const BusinessModels = () => (
             </Button>
           </div>
         ))}
-      </div>
+      </SlidingGrid>
 
       {/* Contact banner */}
       <div id="outlet-models" className="scroll-mt-24 mt-16 pt-12 border-t border-border">

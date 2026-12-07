@@ -1,4 +1,5 @@
 # Tasks
+- [x] Add manual left/right sliding content throughout all 18 homepage sections; 19 sliders verified on phone/desktop, menu dropdowns and WhatsApp enquiry preserved, 15 tests passed and reported NotFound error absent.
 - [x] Add expandable menu categories, photo-free sample stories, side-by-side outlet sliding and equal location grids; phone/desktop controls verified, build OK and reported startup error absent.
 - [x] Complete a homepage-wide redesign with existing data and colours; currentUser reference absent, preview build OK, 15 tests passed and slides/navigation/WhatsApp enquiry verified at phone, tablet and desktop sizes.
 - [x] Redesign the homepage with existing colours and content; guard the startup container and verify desktop/mobile navigation (16 tests and phone/tablet/desktop checks passed).

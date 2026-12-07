@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { GraduationCap, Building2, Train, ShoppingBag, MapPin } from "lucide-react";
 
 const locations = [
@@ -30,14 +31,14 @@ const LocationStrategy = () => (
           ))}
         </div>
         <h3 className="md:col-span-6 mt-4 text-sm font-bold uppercase  text-muted-foreground">Ideal Locations</h3>
-        <div className="md:col-span-6 grid grid-cols-2 gap-4 lg:grid-cols-5">
+        <SlidingGrid label="ideal locations" columns={4} className="md:col-span-6">
           {locations.map(loc => (
             <div key={loc.label} className="flex min-w-0 flex-col items-start gap-4 p-4 md:p-5 rounded-lg bg-card border border-border">
               <loc.icon className="h-6 w-6 text-primary shrink-0" aria-hidden="true" />
               <span className="font-semibold text-sm break-words">{loc.label}</span>
             </div>
           ))}
-        </div>
+        </SlidingGrid>
       </div>
     </div>
   </section>

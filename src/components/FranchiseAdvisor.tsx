@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { useRef, useState } from "react";
 import { ArrowRight, Check, Loader2, MessageCircle, Sparkles } from "lucide-react";
 import { FunctionsHttpError } from "@supabase/supabase-js";
@@ -70,8 +71,10 @@ const FranchiseAdvisor = () => {
             <Button asChild size="lg" className="h-auto min-h-11 w-full whitespace-normal"><a href={advisorWhatsApp(budget, city, goals, result.terms?.title ?? "Budget / goals review needed")} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-5 w-5 shrink-0" /> Discuss my plan on WhatsApp</a></Button>
           </div> : <div className="space-y-6">
             <h3 className="h-card">Two paths. Your ambition.</h3>
+            <SlidingGrid label="advisor options" columns={1}>
             <div className="border-b border-border pb-6"><p className="mb-2 text-sm font-medium text-primary">01 / Own-brand business</p><h4 className="text-xl font-extrabold">Business Training Program</h4><p className="mt-2 text-2xl font-extrabold">₹49,999</p><p className="mt-2 text-sm text-muted-foreground">Chaat preparation, operations and setup guidance. No Bangarpet Chatzz brand rights.</p></div>
             <div><p className="mb-2 text-sm font-medium text-primary">02 / Brand partnership</p><h4 className="text-xl font-extrabold">Franchise &amp; Branding</h4><p className="mt-2 text-2xl font-extrabold">₹1,49,999</p><p className="mt-2 text-sm text-muted-foreground">Training plus brand rights and branding support. ₹39,999 annual brand renewal.</p></div>
+            </SlidingGrid>
             <Button asChild variant="link" className="px-0"><a href="#models">Compare both models <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
           </div>}
         </div>

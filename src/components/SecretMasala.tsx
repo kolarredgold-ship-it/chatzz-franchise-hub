@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { Flame, Package, Truck, Lock } from "lucide-react";
 
 const highlights = [
@@ -21,7 +22,7 @@ const SecretMasala = () => (
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+      <SlidingGrid label="secret masala" columns={2}>
         {/* Left: package highlights */}
         <div className="border-t border-background/20 pt-8">
           <ul className="space-y-5">
@@ -54,7 +55,7 @@ const SecretMasala = () => (
             </div>
           </div>
         </div>
-      </div>
+      </SlidingGrid>
     </div>
   </section>
 );

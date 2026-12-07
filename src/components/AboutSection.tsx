@@ -1,3 +1,4 @@
+import { SlidingGrid } from "@/components/SlidingGrid";
 import { Zap, ShieldCheck, MapPin, Clock } from "lucide-react";
 
 const highlights = [
@@ -25,14 +26,14 @@ const AboutSection = () => (
         </p>
         </div>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 mt-12 py-8 border-y border-border">
+      <SlidingGrid label="business highlights" columns={4} className="mt-12 py-8 border-y border-border">
         {highlights.map((h) => (
           <div key={h.label} className="flex items-center gap-3">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-brand/10"><h.icon className="h-5 w-5 text-brand" /></span>
             <span className="text-sm font-bold">{h.label}</span>
           </div>
         ))}
-      </div>
+      </SlidingGrid>
     </div>
   </section>
 );
