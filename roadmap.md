@@ -1,5 +1,5 @@
 # Tasks
-- [x] Add manual left/right sliding content throughout all 18 homepage sections; 19 sliders verified on phone/desktop, menu dropdowns and WhatsApp enquiry preserved, 15 tests passed and reported NotFound error absent.
+- [x] Undo the homepage-wide section sliders and restore the previous grids; App.tsx error absent, 16 tests passed and phone menu verified.
 - [x] Add expandable menu categories, photo-free sample stories, side-by-side outlet sliding and equal location grids; phone/desktop controls verified, build OK and reported startup error absent.
 - [x] Complete a homepage-wide redesign with existing data and colours; currentUser reference absent, preview build OK, 15 tests passed and slides/navigation/WhatsApp enquiry verified at phone, tablet and desktop sizes.
 - [x] Redesign the homepage with existing colours and content; guard the startup container and verify desktop/mobile navigation (16 tests and phone/tablet/desktop checks passed).
@@ -21,5 +21,5 @@
 - [x] Add clearly labelled fictional sample partner stories, portraits and outcomes as requested.
 - [x] Link all 100 guide pages in the footer.
 - [x] Redesign the footer with a professional, structured layout.
-- [ ] Replace the site logo with the user's uploaded logo in header, footer and browser tab icon.
-- [ ] Build the 11 supplied Bangarpet chats search pages, including franchise cost and profit margin, and link them from the hero, directory, footer and sitemap.
+- [x] Replace the site logo with the user's uploaded logo in header, footer and browser tab icon.
+- [x] Build the 11 supplied Bangarpet chats search pages, including franchise cost and profit margin, and link them from the hero, directory, footer and sitemap.

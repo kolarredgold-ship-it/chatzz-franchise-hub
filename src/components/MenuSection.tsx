@@ -1,4 +1,3 @@
-import { SlidingGrid } from "@/components/SlidingGrid";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
 
@@ -77,8 +76,7 @@ const MenuSection = () => (
       </h2>
       <p className="text-muted-foreground mb-10">A customisable menu of Bangarpet favourites and café classics.</p>
 
-      <Accordion type="multiple">
-        <SlidingGrid label="menu categories">
+      <Accordion type="multiple" className="grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3">
         {menuCategories.map((cat) => (
           <AccordionItem key={cat.name} value={cat.name} className="rounded-lg border border-border bg-background px-5">
             <AccordionTrigger className="min-h-16 gap-3 text-left font-extrabold hover:no-underline">{cat.name}</AccordionTrigger>
@@ -98,7 +96,6 @@ const MenuSection = () => (
             </AccordionContent>
           </AccordionItem>
         ))}
-        </SlidingGrid>
       </Accordion>
 
       <p className="text-sm text-muted-foreground text-center mt-10 max-w-2xl mx-auto">

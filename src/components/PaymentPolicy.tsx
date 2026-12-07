@@ -1,4 +1,3 @@
-import { SlidingGrid } from "@/components/SlidingGrid";
 import { CalendarX, ShieldOff, HandCoins } from "lucide-react";
 
 const policies = [
@@ -21,7 +20,7 @@ const PaymentPolicy = () => (
       </div>
 
       <div className="border-y border-border py-8 md:py-10">
-        <SlidingGrid label="payment policies">
+        <div className="grid sm:grid-cols-3 gap-8 md:gap-4 divide-y sm:divide-y-0 sm:divide-x divide-border">
           {policies.map((p) => (
             <div key={p.title} className="flex flex-col items-center text-center px-4 pt-8 sm:pt-0 first:pt-0">
               <div className="relative w-12 h-12 mb-4 rounded-md bg-primary/10 flex items-center justify-center">
@@ -33,7 +32,7 @@ const PaymentPolicy = () => (
               <p className="text-xs md:text-sm text-muted-foreground">{p.desc}</p>
             </div>
           ))}
-        </SlidingGrid>
+        </div>
       </div>
     </div>
   </section>

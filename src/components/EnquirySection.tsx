@@ -1,4 +1,3 @@
-import { SlidingGrid } from "@/components/SlidingGrid";
 import { useState } from "react";
 import { Phone, MessageCircle, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -62,7 +61,7 @@ const EnquirySection = () => {
           </Button>
         </form>
 
-        <SlidingGrid label="contact options" columns={1} className="mt-8">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
           <Button asChild variant="outline" size="lg">
             <a href="tel:9738959525"><Phone className="mr-2 h-5 w-5" /> Call Now</a>
           </Button>
@@ -71,7 +70,7 @@ const EnquirySection = () => {
               <MessageCircle className="mr-2 h-5 w-5" /> WhatsApp Chat
             </a>
           </Button>
-        </SlidingGrid>
+        </div>
       </div>
     </section>
   );

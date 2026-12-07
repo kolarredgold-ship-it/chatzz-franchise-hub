@@ -1,4 +1,3 @@
-import { SlidingGrid } from "@/components/SlidingGrid";
 import { Users, Repeat, TrendingUp, ShoppingBag, Check } from "lucide-react";
 
 const drivers = [
@@ -32,14 +31,14 @@ const DemandSection = () => (
           </ul>
           <p className="text-sm mt-6 pt-6 border-t border-border text-muted-foreground">This demand structure ensures steady daily turnover, which is critical for franchise profitability.</p>
         </div>
-        <SlidingGrid label="market demand" className="lg:col-span-2" columns={2}>
+        <div className="lg:col-span-2 grid sm:grid-cols-2 gap-4">
           {drivers.map((d) => (
             <div key={d.title} className="flex gap-4 p-5 rounded-lg bg-background border border-border">
               <d.icon className="h-7 w-7 text-primary shrink-0" />
               <div><h3 className="h-card mb-1">{d.title}</h3><p className="text-xs text-muted-foreground">{d.desc}</p></div>
             </div>
           ))}
-        </SlidingGrid>
+        </div>
       </div>
     </div>
   </section>

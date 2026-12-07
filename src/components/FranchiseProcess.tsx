@@ -1,4 +1,3 @@
-import { SlidingGrid } from "@/components/SlidingGrid";
 import { MousePointerClick, CreditCard, Landmark, Mail, Truck, UserCheck, PlayCircle } from "lucide-react";
 
 const steps = [
@@ -25,9 +24,9 @@ const FranchiseProcess = () => (
       </div>
 
       <div>
-        <SlidingGrid label="franchise steps" columns={2}>
+        <ol className="grid gap-x-10 gap-y-6 md:grid-cols-2">
           {steps.map((s, i) => (
-            <div key={i} className="flex items-start gap-4 py-5 border-t border-brand-foreground/20">
+            <li key={i} className="flex items-start gap-4 py-5 border-t border-brand-foreground/20">
               <div className="shrink-0 relative">
                 <div className="w-11 h-11 rounded-md bg-brand-foreground/10 text-secondary flex items-center justify-center font-extrabold text-lg">
                   {i + 1}
@@ -39,9 +38,9 @@ const FranchiseProcess = () => (
                   <s.icon className="h-5 w-5 text-secondary" />
                 </div>
               </div>
-            </div>
+            </li>
           ))}
-        </SlidingGrid>
+        </ol>
       </div>
     </div>
   </section>
