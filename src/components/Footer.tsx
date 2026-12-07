@@ -26,7 +26,7 @@ const factPoints = [
 const programLinks = [
   { label: "Business Training Program", note: "₹49,999 program fee", href: "/#models" },
   { label: "Franchise & Branding Program", note: "₹1,49,999 + ₹39,999 renewal", href: "/#models" },
-  { label: "Café Model", note: "₹15,00,000 total investment", href: "/#models" },
+  { label: "Model 3 · Café Model", note: "₹15,00,000 total investment", href: "/#outlet-models" },
 ];
 
 const ColumnLabel = ({ children }: { children: string }) => (

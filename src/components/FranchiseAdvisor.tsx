@@ -61,7 +61,7 @@ const FranchiseAdvisor = () => {
         <div ref={resultRef} aria-live="polite" aria-busy={loading} className="min-w-0 border-t border-border pt-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
           {result ? <div className="space-y-5">
             <span className="eyebrow">Your recommendation</span>
-            <h3 className="text-2xl font-extrabold text-accent">{result.terms?.title ?? "Plan your next step first"}</h3>
+            <h3 className="text-2xl font-extrabold text-accent">{result.option === "cafe" ? "Model 3 · Café Model" : result.terms?.title ?? "Plan your next step first"}</h3>
             {result.terms && <div><p className="text-3xl font-extrabold">{formatRupees(result.terms.fee)} <span className="text-sm font-medium text-muted-foreground">{result.option === "cafe" ? "total investment" : "program fee"}</span></p><p className="mt-1 text-sm text-muted-foreground">{result.option === "cafe" ? "Confirm recurring brand terms and itemised scope with our team." : result.terms.renewal ? `${formatRupees(result.terms.renewal)} annual brand renewal` : "Own brand · No annual renewal fee"}</p></div>}
             <p className="text-sm leading-relaxed">{result.summary}</p>
             <ul className="space-y-3">{result.reasons.map((reason, i) => <li key={i} className="flex gap-3 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" /><span>{reason}</span></li>)}</ul>

@@ -35,7 +35,7 @@ const slides = [
   },
   {
     icon: Coffee,
-    badge: "Outlet Format · Café",
+    badge: "Model 3 · Café",
     quote: "Build Your Own Café Culture.",
     title: "Café Model",
     line: "A larger seated format with chaats, milkshakes, burgers, pizzas and sandwiches for high-street neighbourhoods.",

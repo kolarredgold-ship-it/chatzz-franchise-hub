@@ -1,4 +1,5 @@
 # Tasks
+- [x] Label café as Model 3 across the public slide, pricing section, footer, enquiry choice, guide comparisons and advisor heading; preserve prices and stored records, 16 tests and phone checks passed.
 - [x] Undo the homepage-wide section sliders and restore the previous grids; App.tsx error absent, 16 tests passed and phone menu verified.
 - [x] Add expandable menu categories, photo-free sample stories, side-by-side outlet sliding and equal location grids; phone/desktop controls verified, build OK and reported startup error absent.
 - [x] Complete a homepage-wide redesign with existing data and colours; currentUser reference absent, preview build OK, 15 tests passed and slides/navigation/WhatsApp enquiry verified at phone, tablet and desktop sizes.

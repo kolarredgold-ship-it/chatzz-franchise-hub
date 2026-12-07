@@ -60,7 +60,7 @@ const BusinessModels = () => (
           Choose The <span className="text-gradient">Business Model</span> That Fits You
         </h2>
         <p className="text-muted-foreground max-w-xl">
-          Two proven paths to build your food business — with or without our brand.
+          Three business models: training, franchise & branding, and café.
         </p>
       </div>
 
@@ -144,7 +144,7 @@ const BusinessModels = () => (
 
       {/* Contact banner */}
       <div id="outlet-models" className="scroll-mt-24 mt-16 pt-12 border-t border-border">
-        <span className="eyebrow">Outlet formats</span>
+        <span className="eyebrow text-primary">Model 3</span>
         <h2 className="h-sec mb-4"><span className="text-gradient">Café</span> Model</h2>
         <p className="max-w-2xl mb-8 text-muted-foreground">Total investment options for your Bangarpet Chatzz outlet. Suggested specifications below are indicative and subject to location and final approval.</p>
         <div className="grid gap-6">
