@@ -6,64 +6,64 @@ const menuCategories = [
   {
     name: "🥣 Pani Puri Variants",
     items: [
-      { name: "Pani Puri", price: "₹35" },
-      { name: "Amchur Pani Puri", price: "₹35" },
-      { name: "Pudina Pani Puri", price: "₹35" },
-      { name: "Dahi Puri", price: "₹35" },
+      { name: "Pani Puri" },
+      { name: "Amchur Pani Puri" },
+      { name: "Pudina Pani Puri" },
+      { name: "Dahi Puri" },
     ],
   },
   {
     name: "🌶️ Puri & Masala Items",
     items: [
-      { name: "Masala Puri", price: "₹35" },
-      { name: "Sev Masala", price: "₹35" },
-      { name: "Bun Masala", price: "₹35" },
-      { name: "Peanut Masala", price: "₹35" },
-      { name: "Boti Masala", price: "₹35" },
+      { name: "Masala Puri" },
+      { name: "Sev Masala" },
+      { name: "Bun Masala" },
+      { name: "Peanut Masala" },
+      { name: "Boti Masala" },
     ],
   },
   {
     name: "🍲 Bhel Varieties",
     items: [
-      { name: "Bhel Puri", price: "₹35" },
-      { name: "Sev Puri", price: "₹35" },
-      { name: "Nippat Bhel", price: "₹35" },
-      { name: "Chakli Bhel", price: "₹35" },
-      { name: "Kurkure Bhel", price: "₹35" },
-      { name: "Chips Bhel", price: "₹35" },
-      { name: "Pudina Bhel", price: "₹35" },
-      { name: "Lemon Bhel", price: "₹35" },
-      { name: "Ghee Bhel", price: "₹35" },
-      { name: "Tomato Bhel", price: "₹35" },
-      { name: "Spicy Bhel", price: "₹35" },
-      { name: "Sweet Bhel", price: "₹35" },
-      { name: "Amchur Bhel", price: "₹35" },
-      { name: "Sprouts Bhel", price: "₹40" },
-      { name: "Achar Mango Bhel", price: "₹35" },
-      { name: "Achar Lemon Bhel", price: "₹35" },
+      { name: "Bhel Puri" },
+      { name: "Sev Puri" },
+      { name: "Nippat Bhel" },
+      { name: "Chakli Bhel" },
+      { name: "Kurkure Bhel" },
+      { name: "Chips Bhel" },
+      { name: "Pudina Bhel" },
+      { name: "Lemon Bhel" },
+      { name: "Ghee Bhel" },
+      { name: "Tomato Bhel" },
+      { name: "Spicy Bhel" },
+      { name: "Sweet Bhel" },
+      { name: "Amchur Bhel" },
+      { name: "Sprouts Bhel" },
+      { name: "Achar Mango Bhel" },
+      { name: "Achar Lemon Bhel" },
     ],
   },
   {
     name: "🧀 Special & Fusion",
     items: [
-      { name: "Cheese Puri", price: "₹50" },
-      { name: "Special Cheese Masala", price: "₹50" },
-      { name: "Chocolate Puri", price: "₹50" },
-      { name: "Chocolate Dahi Puri", price: "₹50" },
-      { name: "Layers Choco Punch", price: "₹50" },
-      { name: "Spicy Dahi Boondi", price: "₹35" },
+      { name: "Cheese Puri" },
+      { name: "Special Cheese Masala" },
+      { name: "Chocolate Puri" },
+      { name: "Chocolate Dahi Puri" },
+      { name: "Layers Choco Punch" },
+      { name: "Spicy Dahi Boondi" },
     ],
   },
   {
     name: "🥤 Drinks",
     items: [
-      { name: "Masala Cool Drink", price: "₹30" },
+      { name: "Masala Cool Drink" },
     ],
   },
-  { name: "🥛 Milkshakes", items: [{ name: "Milkshake varieties", price: "Enquire" }] },
-  { name: "🍔 Burgers", items: [{ name: "Burger varieties", price: "Enquire" }] },
-  { name: "🍕 Pizzas", items: [{ name: "Pizza varieties", price: "Enquire" }] },
-  { name: "🥪 Sandwiches", items: [{ name: "Sandwich varieties", price: "Enquire" }] },
+  { name: "🥛 Milkshakes", items: [{ name: "Milkshake varieties" }] },
+  { name: "🍔 Burgers", items: [{ name: "Burger varieties" }] },
+  { name: "🍕 Pizzas", items: [{ name: "Pizza varieties" }] },
+  { name: "🥪 Sandwiches", items: [{ name: "Sandwich varieties" }] },
 ];
 
 const MenuSection = () => (
@@ -73,7 +73,7 @@ const MenuSection = () => (
       <h2 className="h-sec mb-4">
         Our <span className="text-gradient">Menu</span>
       </h2>
-      <p className="text-muted-foreground mb-10">A feast of flavors waiting for your franchise!</p>
+      <p className="text-muted-foreground mb-10">A customisable menu of Bangarpet favourites and café classics.</p>
 
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {menuCategories.map((cat) => (
@@ -88,7 +88,6 @@ const MenuSection = () => (
                       <Badge className="text-xs px-1.5 py-0 bg-accent text-accent-foreground">⭐ Best Seller</Badge>
                     )}
                   </span>
-                  <span className="font-semibold text-primary shrink-0 ml-2">{item.price}</span>
                 </li>
               ))}
             </ul>
@@ -97,7 +96,7 @@ const MenuSection = () => (
       </div>
 
       <p className="text-sm text-muted-foreground text-center mt-10 max-w-2xl mx-auto">
-        Prices may vary by location. Menu prices are indicative only; final selling prices depend on area, city, rent and local market conditions. Ask our team for milkshake, burger, pizza and sandwich varieties available at your location.
+        Our menu is customisable to suit your outlet and local preferences. Ask our team about the chaat, milkshake, burger, pizza and sandwich varieties available for your location.
       </p>
     </div>
   </section>
