@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel";
 import shopMockup from "@/assets/shop-mockup.asset.json";
 import { Link } from "react-router-dom";
-import { bangarpetGuides } from "@/lib/franchise-guides";
 
 const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%20franchise.%20Please%20share%20details.";
 
@@ -78,7 +77,7 @@ const HeroSection = () => {
   }, [api, autoplay, paused, reducedMotion]);
 
   return (
-    <><section className="hero-slideshow relative overflow-hidden bg-foreground">
+    <section className="hero-slideshow relative overflow-hidden bg-foreground">
       <div className="absolute inset-0">
         <img
           src={shopMockup.url}
@@ -148,14 +147,6 @@ const HeroSection = () => {
       </Carousel>
 
     </section>
-    <nav className="border-b border-border bg-background" aria-label="Bangarpet chats franchise answers">
-      <div className="container max-w-6xl mx-auto px-6 md:px-10 py-6">
-        <h2 className="h-card mb-4">Bangarpet chats franchise: your questions answered</h2>
-        <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
-          {bangarpetGuides.map(guide => <li key={guide.slug}><Link to={`/franchise-guides/${guide.slug}`} className="flex items-start gap-2 text-sm text-muted-foreground hover:text-primary"><ArrowRight className="mt-1 h-4 w-4 shrink-0 text-primary" /><span>{guide.title}</span></Link></li>)}
-        </ul>
-      </div>
-    </nav></>
   );
 };
 
