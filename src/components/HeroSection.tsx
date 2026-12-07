@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { MessageCircle, ArrowRight, GraduationCap, Store, Coffee, Sparkles, Pause, Play } from "lucide-react";
-import Autoplay from "embla-carousel-autoplay";
+import { useSlideshowAutoplay } from "@/hooks/use-slideshow-autoplay";
 import { Button } from "@/components/ui/button";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "@/components/ui/carousel";
 import shopMockup from "@/assets/shop-mockup.asset.json";
@@ -48,7 +48,7 @@ const HeroSection = () => {
   const [selected, setSelected] = useState(0);
   const [paused, setPaused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const autoplay = useMemo(() => Autoplay({ active: !reducedMotion && !paused, delay: 7500, stopOnInteraction: false, stopOnMouseEnter: true, stopOnFocusIn: true }), [reducedMotion, paused]);
+  const autoplayPlugins = useSlideshowAutoplay(api, paused, reducedMotion);
 
   useEffect(() => {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -70,12 +70,6 @@ const HeroSection = () => {
     };
   }, [api]);
 
-  useEffect(() => {
-    if (!api || reducedMotion) return;
-    if (paused) autoplay.stop();
-    else autoplay.play();
-  }, [api, autoplay, paused, reducedMotion]);
-
   return (
     <section className="hero-slideshow relative overflow-hidden bg-foreground">
       <div className="absolute inset-0">
@@ -90,7 +84,7 @@ const HeroSection = () => {
 
       <Carousel
         opts={{ loop: true, duration: 35 }}
-        plugins={[autoplay]}
+        plugins={autoplayPlugins}
         setApi={setApi}
         className="relative w-full"
         aria-label="Bangarpet Chatzz business models"

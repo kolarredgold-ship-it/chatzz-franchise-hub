@@ -19,6 +19,7 @@
 - Use the shared Embla carousel for sliding story content with swipe and accessible manual navigation, avoiding automatic motion.
 
 ## Hero slideshow
+- Keep autoplay plugins stable and control only Embla's initialized instance through the slideshow hook; this prevents uninitialized-engine crashes and preserves pause across interaction changes.
 - Use the shared Embla carousel and its autoplay plugin for hero slides; pause on hover/focus and disable automatic motion for reduced-motion preferences to preserve accessible navigation.
 - Keep hero slides at a shared responsive height, with direct slide selectors and a pause control; exclude inactive-slide links from keyboard navigation to prevent jumps to hidden content.
 
