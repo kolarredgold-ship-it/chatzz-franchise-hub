@@ -106,30 +106,31 @@
 /* One standard type system: every heading, label and card title comes from here. */
 @layer components {
   .hero-shade {
-    background: linear-gradient(90deg, hsl(var(--foreground) / 0.92), hsl(var(--foreground) / 0.68) 55%, hsl(var(--foreground) / 0.3));
+    background: linear-gradient(180deg, hsl(var(--foreground) / 0.62), hsl(var(--foreground) / 0.85) 60%, hsl(var(--foreground) / 0.94));
   }
   .hero-slide {
-    height: 460px;
+    height: 480px;
     padding-top: 24px;
     padding-bottom: 76px;
   }
   .hero-slide-title {
     min-height: 72px;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
+    justify-content: center;
   }
   .hero-slide-description {
     min-height: 88px;
   }
   @media (min-width: 768px) {
     .hero-slide {
-      height: min(620px, calc(100svh - 120px));
+      height: min(660px, calc(100svh - 144px));
       min-height: 460px;
       padding-top: 40px;
       padding-bottom: 92px;
     }
     .hero-slide-title {
-      min-height: 120px;
+      min-height: 116px;
     }
     .hero-slide-description {
       min-height: 78px;

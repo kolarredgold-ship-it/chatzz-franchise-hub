@@ -17,19 +17,19 @@ const Header = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border shadow-sm">
-      <div className="container flex items-center justify-between h-16">
+    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
+      <div className="container max-w-7xl px-5 md:px-8 flex items-center justify-between h-16 md:h-20">
         <a href="#" className="flex items-center">
-          <img src={logo.url} alt="Bangarpet Chatzz" className="h-11 w-auto" />
+          <img src={logo.url} alt="Bangarpet Chatzz" className="h-11 md:h-14 w-auto" />
         </a>
 
-        <nav className="hidden lg:flex items-center gap-4">
+        <nav className="hidden lg:flex items-center gap-6" aria-label="Main navigation">
           {navLinks.map((l) => (
             <a key={l.href} href={l.href} className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
               {l.label}
             </a>
           ))}
-          <Button asChild size="sm" className="rounded-full">
+          <Button asChild size="sm" className="rounded-md h-11 px-5">
             <a href="tel:9738959525"><Phone className="mr-1 h-4 w-4" /> Call Now</a>
           </Button>
         </nav>
@@ -40,14 +40,14 @@ const Header = () => {
       </div>
 
       {open && (
-        <nav className="lg:hidden border-t border-border bg-background pb-4">
+        <nav className="lg:hidden border-t border-border bg-background pb-4 max-h-[calc(100svh-80px)] overflow-y-auto" aria-label="Mobile navigation">
           {navLinks.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block px-6 py-3 text-sm font-medium hover:bg-muted transition-colors">
               {l.label}
             </a>
           ))}
           <div className="px-6 pt-2">
-            <Button asChild size="sm" className="w-full rounded-full">
+            <Button asChild size="sm" className="w-full rounded-md h-11">
               <a href="tel:9738959525"><Phone className="mr-1 h-4 w-4" /> Call Now</a>
             </Button>
           </div>

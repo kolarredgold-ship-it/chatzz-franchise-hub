@@ -1,4 +1,5 @@
 # Tasks
+- [x] Redesign the homepage with existing colours and content; guard the startup container and verify desktop/mobile navigation (16 tests and phone/tablet/desktop checks passed).
 - [x] Remove Kiosk from slides, program listings, enquiries and search content; preserve historical staff choices and verify remaining options (24 rule tests and mobile/desktop checks passed).
 - [ ] Deploy updated advisor rules excluding Kiosk (blocked: Lovable Cloud is paused; owner must request resumption before deployment).
 - [ ] Add agent integrations for public franchise guides and outlet options, plus matching browser tools; hold server access configuration until the user chooses public or OAuth.

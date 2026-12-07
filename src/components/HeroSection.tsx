@@ -100,17 +100,17 @@ const HeroSection = () => {
             const Heading = index === 0 ? "h1" : "h2";
             return (
             <CarouselItem key={slide.title} className="pl-0" aria-hidden={selected !== index} aria-label={`${index + 1} of ${slides.length}`}>
-              <div className="hero-slide container relative max-w-6xl mx-auto px-6 md:px-10 flex flex-col items-start justify-center text-left">
-                <span className="flex items-center gap-2 mb-5 text-xs font-bold uppercase text-secondary">
+              <div className="hero-slide container relative max-w-6xl mx-auto px-6 md:px-10 flex flex-col items-center justify-center text-center">
+                <span className="flex items-center gap-2 mb-4 text-xs font-bold uppercase text-secondary">
                   <slide.icon className="h-4 w-4 shrink-0" aria-hidden="true" />{slide.badge}
                 </span>
-                <Heading className="hero-slide-title max-w-3xl text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-3 text-primary-foreground">
+                <Heading className="hero-slide-title max-w-4xl text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 text-primary-foreground">
                   {slide.title}
                 </Heading>
-                <p className="max-w-xl text-secondary text-base md:text-xl font-extrabold mb-4">
+                <p className="max-w-2xl text-secondary text-base md:text-xl font-extrabold mb-4">
                   {slide.quote}
                 </p>
-                <p className="hero-slide-description text-sm md:text-base text-primary-foreground/90 mb-6 max-w-xl leading-relaxed">
+                <p className="hero-slide-description text-sm md:text-base text-primary-foreground/90 mb-6 max-w-2xl leading-relaxed">
                   {slide.line}
                 </p>
                 <div className="grid grid-cols-2 sm:flex w-full sm:w-auto gap-3">
@@ -128,11 +128,12 @@ const HeroSection = () => {
           );})}
         </CarouselContent>
 
-        <div className="absolute bottom-4 inset-x-0 container max-w-6xl mx-auto px-6 md:px-10 flex items-center justify-between gap-2">
-          <div className="flex items-center" role="group" aria-label="Choose business model slide">
+        <div className="absolute bottom-4 inset-x-0 container max-w-6xl mx-auto px-6 md:px-10 flex items-center justify-between gap-2 border-t border-primary-foreground/20 pt-3">
+          <div className="flex items-center gap-1 md:gap-2" role="group" aria-label="Choose business model slide">
             {slides.map((slide, index) => (
-              <Button key={slide.title} variant="ghost" size="icon" className="h-9 w-7 hover:bg-background/10" aria-label={`Show ${slide.title}`} aria-pressed={selected === index} title={slide.title} onClick={() => api?.scrollTo(index)}>
+              <Button key={slide.title} variant="ghost" className="h-11 px-2 md:px-3 gap-2 text-primary-foreground hover:text-secondary hover:bg-background/10" aria-label={`Show ${slide.title}`} aria-pressed={selected === index} title={slide.title} onClick={() => api?.scrollTo(index)}>
                 <span className={`h-1.5 rounded-full transition-all motion-reduce:transition-none ${selected === index ? "w-5 bg-secondary" : "w-1.5 bg-primary-foreground/50"}`} />
+                <span className="hidden lg:inline text-xs">{slide.title}</span>
               </Button>
             ))}
           </div>

@@ -1,5 +1,8 @@
 # AGENTS.md
 
+## Application startup
+- Check the DOM root before mounting React rather than asserting it exists, so missing markup produces an explicit startup error without nullable access.
+
 ## Typography
 
 - One font family site-wide, set on `body` in `src/index.css`; headings inherit it. Never add a second typeface or an inline `style={{ fontFamily }}` override — use the shared classes `.eyebrow` (section label), `.h-sec` (section title), `.h-card` (card/panel title) and Tailwind text utilities instead.
