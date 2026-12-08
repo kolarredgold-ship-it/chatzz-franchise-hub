@@ -33,7 +33,7 @@ const ColumnLabel = ({ children }: { children: string }) => (
   <h2 className="eyebrow text-secondary mb-4">{children}</h2>
 );
 
-const Footer = () => (
+const Footer = ({ showGuides = true }: { showGuides?: boolean }) => (
   <footer className="bg-foreground text-background">
     <div className="border-b border-background/10">
       <div className="container max-w-6xl mx-auto px-4 py-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
@@ -142,7 +142,7 @@ const Footer = () => (
         </div>
       </div>
 
-      <section className="mt-14 border-y border-background/15 py-8" aria-labelledby="footer-guides-heading">
+      {showGuides && <section className="mt-14 border-y border-background/15 py-8" aria-labelledby="footer-guides-heading">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 id="footer-guides-heading" className="eyebrow text-secondary">Franchise guides</h2>
@@ -184,7 +184,7 @@ const Footer = () => (
             </details>
           ))}
         </div>
-      </section>
+      </section>}
 
       <div className="mt-10 flex flex-col gap-2 border-t border-background/10 pt-6 text-xs text-background/70 sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} Bangarpet Chatzz™. All rights reserved.</p>

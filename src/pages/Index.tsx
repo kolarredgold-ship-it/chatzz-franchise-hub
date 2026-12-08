@@ -44,7 +44,7 @@ const Index = () => (
       <PartnerStories />
       <EnquirySection />
     </main>
-    <Footer />
+    <Footer showGuides={false} />
   </div>
 );
 
