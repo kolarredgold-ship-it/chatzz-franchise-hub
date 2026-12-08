@@ -1,6 +1,6 @@
 # Tasks
 - [x] Match all 11 requested search landing titles and add homepage buttons; verify every page, directory/footer links, sitemap and phone/tablet layouts; four guide tests passed and reported Index.tsx error absent.
-- [ ] Set immediate redirects for these 11 pages only if requested (blocked: awaiting the user's choice between readable pages with homepage buttons and immediate homepage redirects).
+- [x] Keep all 11 search pages readable with homepage buttons and no immediate redirects, as confirmed by the user.
 - [x] Fix slideshow autoplay initialization crash; 20 tests passed, phone/desktop playback, pause/resume, motion preferences, route remounts and other sliders verified without runtime errors; reported App.tsx argument error absent.
 - [x] Label café as Model 3 across the public slide, pricing section, footer, enquiry choice, guide comparisons and advisor heading; preserve prices and stored records, 16 tests and phone checks passed.
 - [x] Undo the homepage-wide section sliders and restore the previous grids; App.tsx error absent, 16 tests passed and phone menu verified.
