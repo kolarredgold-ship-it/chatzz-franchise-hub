@@ -1,4 +1,5 @@
 # Tasks
+- [x] Add the 11 Bangarpet chats SEO pages directly to the homepage footer; verified every destination and the first landing page, with four guide tests passing and no runtime errors.
 - [x] Remove the Franchise guides section from the homepage only; retain the guide pages and their footer links elsewhere.
 - [x] Add brand trademark notation across site text and metadata; show the 11 search-page footer links expanded, verify all 111 links and footer-to-guide-to-home navigation at phone/tablet/desktop sizes; 11 tests passed, build OK, reported startup argument error absent.
 - [x] Match all 11 requested search landing titles and add homepage buttons; verify every page, directory/footer links, sitemap and phone/tablet layouts; four guide tests passed and reported Index.tsx error absent.

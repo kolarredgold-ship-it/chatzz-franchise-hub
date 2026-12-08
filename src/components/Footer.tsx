@@ -2,7 +2,7 @@ import { ArrowRight, Check, ChevronDown, Globe, Instagram, Facebook, MapPin, Mes
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/bangarpet-chatzz-logo.webp.asset.json";
-import { franchiseGuides, guidesByCategory } from "@/lib/franchise-guides";
+import { bangarpetGuides, franchiseGuides, guidesByCategory } from "@/lib/franchise-guides";
 
 const WHATSAPP = "https://wa.me/919738959525?text=" + encodeURIComponent("Hi Bangarpet Chatzz™, I would like to know more about your franchise and training options.");
 
@@ -141,6 +141,36 @@ const Footer = ({ showGuides = true }: { showGuides?: boolean }) => (
           </a>
         </div>
       </div>
+
+      {!showGuides && <section className="mt-14 border-y border-background/15 py-8" aria-labelledby="footer-bangarpet-guides-heading">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 id="footer-bangarpet-guides-heading" className="eyebrow text-secondary">Bangarpet chats guides</h2>
+            <p className="mt-2 text-sm text-background/70">
+              Explore our {bangarpetGuides.length} pages about franchise costs, locations, training and getting started.
+            </p>
+          </div>
+          <Button asChild variant="outline" size="sm" className="shrink-0 rounded-md border-background/25 bg-background/10 text-background hover:bg-background/20 hover:text-background">
+            <Link to="/franchise-guides">
+              View all guides <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+        <nav className="mt-6" aria-label="Bangarpet chats SEO pages">
+          <ul className="grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2 xl:grid-cols-3">
+            {bangarpetGuides.map(guide => (
+              <li key={guide.slug}>
+                <Link
+                  to={`/franchise-guides/${guide.slug}`}
+                  className="inline-block leading-relaxed text-background/80 hover:text-secondary hover:underline underline-offset-4 transition-colors"
+                >
+                  {guide.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </section>}
 
       {showGuides && <section className="mt-14 border-y border-background/15 py-8" aria-labelledby="footer-guides-heading">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
