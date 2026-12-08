@@ -1,20 +1,19 @@
-import { MapPin, Sparkles, Users } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import shopReal from "@/assets/shop-real.asset.json";
 import shopMockup from "@/assets/shop-mockup.asset.json";
 
 const outlets = [
-  { image: shopReal.url, alt: "Bangarpet Chatzz™ live outlet with customers", label: "Live in Bangalore", title: "Peak Evening Rush", description: "Our outlets thrive between 5 PM – 9:30 PM when customer demand peaks." },
+  { image: shopReal.url, alt: "Bangarpet Chatzz™ live outlet with customers", label: "Live in Bangalore", title: "Peak Evening Rush", description: "A look at service during a busy evening at one of our live outlets." },
   { image: shopMockup.url, alt: "Bangarpet Chatzz™ branded outlet mockup", label: "Outlet mockup", title: "Signature Branding", description: "Bright branding for a Bangarpet Chatzz™ outlet." },
 ];
 
 const OutletShowcase = () => (
-  <section id="outlet-showcase" className="py-16 md:py-24 bg-background">
-    <div className="container max-w-6xl mx-auto px-4">
-      <div className="grid gap-4 md:grid-cols-2 mb-8">
-        <span className="eyebrow md:col-span-2">Live Outlet</span>
-        <h2 className="h-sec">Real Stores. Real <span className="text-gradient">Footfall</span>.</h2>
-        <p className="text-muted-foreground max-w-2xl md:self-end">See what a Bangarpet Chatzz™ outlet looks like — bright branding, hungry customers, high evening turnover.</p>
+  <section id="outlet-showcase" className="bg-background py-16 md:py-24">
+    <div className="container mx-auto max-w-6xl px-4">
+      <div className="mb-8 grid gap-4 md:grid-cols-2">
+        <span className="eyebrow md:col-span-2">Outlet gallery</span>
+        <h2 className="h-sec">Real store. Clear <span className="text-gradient">branding</span>.</h2>
+        <p className="max-w-2xl text-muted-foreground md:self-end">See a live Bangarpet Chatzz™ outlet and a clearly labelled branding mockup.</p>
       </div>
       <Carousel opts={{ align: "start", containScroll: "trimSnaps" }} aria-label="Bangarpet Chatzz™ stores">
         <div className="mb-5 flex justify-end gap-3">
@@ -34,12 +33,6 @@ const OutletShowcase = () => (
           </CarouselItem>)}
         </CarouselContent>
       </Carousel>
-      <div className="mt-8 grid grid-cols-3 gap-3 border-y border-border py-5">
-        {[{ icon: MapPin, label: "Prime Spots" }, { icon: Users, label: "Daily Repeat" }, { icon: Sparkles, label: "Hygienic" }].map(item => <div key={item.label} className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center">
-          <item.icon className="h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
-          <span className="text-xs font-bold">{item.label}</span>
-        </div>)}
-      </div>
     </div>
   </section>
 );

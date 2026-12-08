@@ -160,20 +160,6 @@ const BusinessModels = () => (
         </div>
         <p className="mt-6 text-sm text-muted-foreground">The amounts above are total investments, not setup-only costs. Space, staffing, menu and equipment are suggested planning specifications, not guaranteed package inclusions. Confirm the itemised scope, premises costs, working capital and recurring brand terms with our team before payment. These are outlet formats, distinct from the training and brand-association program fees above.</p>
       </div>
-      <div className="mt-12 px-4 py-8 border-y border-border bg-brand text-center">
-        <p className="text-sm font-bold uppercase text-brand-foreground/90 mb-2">
-          For Complete Details, Call or WhatsApp
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-brand-foreground">
-          <a href="tel:7899666679" className="text-xl md:text-2xl font-extrabold hover:underline">
-            7899666679
-          </a>
-          <span className="text-xl md:text-2xl font-extrabold opacity-50">|</span>
-          <a href="tel:9738959525" className="text-xl md:text-2xl font-extrabold hover:underline">
-            9738959525
-          </a>
-        </div>
-      </div>
     </div>
   </section>
 );

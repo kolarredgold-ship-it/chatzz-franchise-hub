@@ -70,10 +70,15 @@ const FranchiseAdvisor = () => {
             <p className="border-t border-border pt-4 text-xs text-muted-foreground">Indicative AI guidance, not a profit guarantee. {result.option === "cafe" ? "Outlet-format amounts are total investments; confirm inclusions and recurring terms." : "Training and brand program fees exclude outlet setup and working capital."} No EMI or security deposit; full payment is required. Final terms and city availability must be confirmed with our team.</p>
             <Button asChild size="lg" className="h-auto min-h-11 w-full whitespace-normal"><a href={advisorWhatsApp(budget, city, goals, result.terms?.title ?? "Budget / goals review needed")} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-5 w-5 shrink-0" /> Discuss my plan on WhatsApp</a></Button>
           </div> : <div className="space-y-6">
-            <h3 className="h-card">Two paths. Your ambition.</h3>
-            <div className="border-b border-border pb-6"><p className="mb-2 text-sm font-medium text-primary">01 / Own-brand business</p><h4 className="text-xl font-extrabold">Business Training Program</h4><p className="mt-2 text-2xl font-extrabold">₹49,999</p><p className="mt-2 text-sm text-muted-foreground">Chaat preparation, operations and setup guidance. No Bangarpet Chatzz™ brand rights.</p></div>
-            <div><p className="mb-2 text-sm font-medium text-primary">02 / Brand partnership</p><h4 className="text-xl font-extrabold">Franchise &amp; Branding</h4><p className="mt-2 text-2xl font-extrabold">₹1,49,999</p><p className="mt-2 text-sm text-muted-foreground">Training plus brand rights and branding support. ₹39,999 annual brand renewal.</p></div>
-            <Button asChild variant="link" className="px-0"><a href="#models">Compare both models <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+            <span className="eyebrow">A useful starting point</span>
+            <h3 className="h-card">A recommendation shaped around your plans</h3>
+            <p className="text-sm leading-relaxed text-muted-foreground">Skip the repeated comparisons. Tell us what you want to build and receive one focused option to discuss with our team.</p>
+            <ul className="space-y-4 border-y border-border py-6">
+              <li className="flex gap-3 text-sm"><Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" /><span>Your available budget and the investment it can support</span></li>
+              <li className="flex gap-3 text-sm"><Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" /><span>Your preferred city, locality and customer setting</span></li>
+              <li className="flex gap-3 text-sm"><Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" /><span>Your choice between an own-brand business and brand partnership</span></li>
+            </ul>
+            <p className="text-xs text-muted-foreground">Guidance only — no guaranteed returns, automatic approval or binding quotation.</p>
           </div>}
         </div>
       </div>
