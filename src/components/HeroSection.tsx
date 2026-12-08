@@ -6,15 +6,15 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import shopMockup from "@/assets/shop-mockup.asset.json";
 import { Link } from "react-router-dom";
 
-const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%20franchise.%20Please%20share%20details.";
+const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%E2%84%A2%20franchise.%20Please%20share%20details.";
 
 const slides = [
   {
     icon: Sparkles,
     badge: "Bangarpet Chats Franchise",
     quote: "Be Your Own Boss. Build Your Own Future.",
-    title: "Bangarpet Chatzz",
-    line: "Explore a Bangarpet chats franchise with Bangarpet Chatzz — authentic chaat and pani puri recipes, business training and branding support.",
+    title: "Bangarpet Chatzz™",
+    line: "Explore a Bangarpet chats franchise with Bangarpet Chatzz™ — authentic chaat and pani puri recipes, business training and branding support.",
     cta: { label: "Explore Models", href: "/franchise-guides/bangarpet-chats-franchise-cost" },
   },
   {
@@ -30,7 +30,7 @@ const slides = [
     badge: "Model 2 · Franchise & Branding",
     quote: "Your Dream. Our Brand.",
     title: "Franchise & Branding",
-    line: "Everything in the training program, plus the right to use the Bangarpet Chatzz brand with full branding support.",
+    line: "Everything in the training program, plus the right to use the Bangarpet Chatzz™ brand with full branding support.",
     cta: { label: "See Franchise Details", href: "/franchise-guides/how-to-get-bangarpet-chats-franchise" },
   },
   {
@@ -75,7 +75,7 @@ const HeroSection = () => {
       <div className="absolute inset-0">
         <img
           src={shopMockup.url}
-          alt="Bangarpet Chatzz outlet"
+          alt="Bangarpet Chatzz™ outlet"
           className="w-full h-full object-cover object-center"
           fetchPriority="high"
         />
@@ -87,7 +87,7 @@ const HeroSection = () => {
         plugins={autoplayPlugins}
         setApi={setApi}
         className="relative w-full"
-        aria-label="Bangarpet Chatzz business models"
+        aria-label="Bangarpet Chatzz™ business models"
       >
         <CarouselContent className="ml-0">
           {slides.map((slide, index) => {

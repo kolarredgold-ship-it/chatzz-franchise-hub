@@ -40,6 +40,7 @@
 - Use the managed email SDK in the scaffolded auth-email-hook; do not add email queues or cron infrastructure because this project uses platform-managed sending.
 
 ## Homepage presentation
+- Format dynamic guide and advisor brand copy through the shared brand formatter, leaving route slugs and URLs unchanged to preserve links.
 - Scope cross-section homepage presentation under `.homepage` and use semantic brand tokens so redesigns do not alter private workspace or research-page layouts.
 
 - Use the shared accordion for expandable menu categories and manual Embla navigation for outlet comparisons; keep actual outlet photos distinct from mockups and avoid automatic motion outside the hero.

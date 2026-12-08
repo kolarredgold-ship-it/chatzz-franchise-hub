@@ -1,3 +1,4 @@
+import { withBrandTrademark } from "@/lib/brand";
 import { useRef, useState } from "react";
 import { ArrowRight, Check, Loader2, MessageCircle, Sparkles } from "lucide-react";
 import { FunctionsHttpError } from "@supabase/supabase-js";
@@ -61,16 +62,16 @@ const FranchiseAdvisor = () => {
         <div ref={resultRef} aria-live="polite" aria-busy={loading} className="min-w-0 border-t border-border pt-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
           {result ? <div className="space-y-5">
             <span className="eyebrow">Your recommendation</span>
-            <h3 className="text-2xl font-extrabold text-accent">{result.option === "cafe" ? "Model 3 · Café Model" : result.terms?.title ?? "Plan your next step first"}</h3>
+            <h3 className="text-2xl font-extrabold text-accent">{result.option === "cafe" ? "Model 3 · Café Model" : withBrandTrademark(result.terms?.title ?? "Plan your next step first")}</h3>
             {result.terms && <div><p className="text-3xl font-extrabold">{formatRupees(result.terms.fee)} <span className="text-sm font-medium text-muted-foreground">{result.option === "cafe" ? "total investment" : "program fee"}</span></p><p className="mt-1 text-sm text-muted-foreground">{result.option === "cafe" ? "Confirm recurring brand terms and itemised scope with our team." : result.terms.renewal ? `${formatRupees(result.terms.renewal)} annual brand renewal` : "Own brand · No annual renewal fee"}</p></div>}
-            <p className="text-sm leading-relaxed">{result.summary}</p>
-            <ul className="space-y-3">{result.reasons.map((reason, i) => <li key={i} className="flex gap-3 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" /><span>{reason}</span></li>)}</ul>
-            <h4 className="h-card">Next steps</h4><ol className="list-decimal space-y-2 pl-5 text-sm">{result.nextSteps.map((step, i) => <li key={i}>{step}</li>)}</ol>
+            <p className="text-sm leading-relaxed">{withBrandTrademark(result.summary)}</p>
+            <ul className="space-y-3">{result.reasons.map((reason, i) => <li key={i} className="flex gap-3 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" /><span>{withBrandTrademark(reason)}</span></li>)}</ul>
+            <h4 className="h-card">Next steps</h4><ol className="list-decimal space-y-2 pl-5 text-sm">{result.nextSteps.map((step, i) => <li key={i}>{withBrandTrademark(step)}</li>)}</ol>
             <p className="border-t border-border pt-4 text-xs text-muted-foreground">Indicative AI guidance, not a profit guarantee. {result.option === "cafe" ? "Outlet-format amounts are total investments; confirm inclusions and recurring terms." : "Training and brand program fees exclude outlet setup and working capital."} No EMI or security deposit; full payment is required. Final terms and city availability must be confirmed with our team.</p>
             <Button asChild size="lg" className="h-auto min-h-11 w-full whitespace-normal"><a href={advisorWhatsApp(budget, city, goals, result.terms?.title ?? "Budget / goals review needed")} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-5 w-5 shrink-0" /> Discuss my plan on WhatsApp</a></Button>
           </div> : <div className="space-y-6">
             <h3 className="h-card">Two paths. Your ambition.</h3>
-            <div className="border-b border-border pb-6"><p className="mb-2 text-sm font-medium text-primary">01 / Own-brand business</p><h4 className="text-xl font-extrabold">Business Training Program</h4><p className="mt-2 text-2xl font-extrabold">₹49,999</p><p className="mt-2 text-sm text-muted-foreground">Chaat preparation, operations and setup guidance. No Bangarpet Chatzz brand rights.</p></div>
+            <div className="border-b border-border pb-6"><p className="mb-2 text-sm font-medium text-primary">01 / Own-brand business</p><h4 className="text-xl font-extrabold">Business Training Program</h4><p className="mt-2 text-2xl font-extrabold">₹49,999</p><p className="mt-2 text-sm text-muted-foreground">Chaat preparation, operations and setup guidance. No Bangarpet Chatzz™ brand rights.</p></div>
             <div><p className="mb-2 text-sm font-medium text-primary">02 / Brand partnership</p><h4 className="text-xl font-extrabold">Franchise &amp; Branding</h4><p className="mt-2 text-2xl font-extrabold">₹1,49,999</p><p className="mt-2 text-sm text-muted-foreground">Training plus brand rights and branding support. ₹39,999 annual brand renewal.</p></div>
             <Button asChild variant="link" className="px-0"><a href="#models">Compare both models <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
           </div>}

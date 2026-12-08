@@ -15,7 +15,7 @@ const WhyChoose = () => (
       <div className="mb-10 max-w-2xl">
         <span className="eyebrow text-primary">Advantages</span>
         <h2 className="h-sec mb-4">
-          Why <span className="text-gradient">Bangarpet Chatzz</span>?
+          Why <span className="text-gradient">Bangarpet Chatzz™</span>?
         </h2>
       </div>
 

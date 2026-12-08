@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/bangarpet-chatzz-logo.webp.asset.json";
 import { franchiseGuides, guidesByCategory } from "@/lib/franchise-guides";
 
-const WHATSAPP = "https://wa.me/919738959525?text=" + encodeURIComponent("Hi Bangarpet Chatzz, I would like to know more about your franchise and training options.");
+const WHATSAPP = "https://wa.me/919738959525?text=" + encodeURIComponent("Hi Bangarpet Chatzz™, I would like to know more about your franchise and training options.");
 
 const exploreLinks = [
   { label: "Home", href: "/" },
@@ -39,7 +39,7 @@ const Footer = () => (
       <div className="container max-w-6xl mx-auto px-4 py-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div>
           <span className="eyebrow text-secondary mb-2">Franchise &amp; training</span>
-          <h2 className="h-card text-2xl">Talk to the Bangarpet Chatzz team</h2>
+          <h2 className="h-card text-2xl">Talk to the Bangarpet Chatzz™ team</h2>
           <p className="mt-2 max-w-md text-sm text-background/70">
             Share your budget, city and goals — we will explain which option fits and what it covers.
           </p>
@@ -62,8 +62,8 @@ const Footer = () => (
     <div className="container max-w-6xl mx-auto px-4 py-14">
       <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Link to="/" className="inline-block rounded-lg bg-background px-4 py-2">
-            <img src={logo.url} alt="Bangarpet Chatzz" className="h-12 w-auto" />
+          <Link to="/" className="inline-flex items-start gap-1 rounded-lg bg-background px-4 py-2">
+            <img src={logo.url} alt="Bangarpet Chatzz™" className="h-12 w-auto" /><span aria-hidden="true" className="text-xs text-foreground">™</span>
           </Link>
           <p className="mt-4 max-w-sm text-sm text-background/70">
             Chaat-led food businesses across Karnataka — mostly Bengaluru, with three outlets in
@@ -127,7 +127,7 @@ const Footer = () => (
         </nav>
 
         <div className="lg:col-span-3">
-          <ColumnLabel>Why Bangarpet Chatzz</ColumnLabel>
+          <ColumnLabel>Why Bangarpet Chatzz™</ColumnLabel>
           <ul className="space-y-2.5 text-sm">
             {factPoints.map(f => (
               <li key={f} className="flex items-start gap-2.5 text-background/80">
@@ -159,7 +159,7 @@ const Footer = () => (
 
         <div className="mt-6">
           {guidesByCategory.map(group => (
-            <details key={group.category} className="group border-t border-background/10 py-4 first:border-t-0 first:pt-0">
+            <details open={group.category === "Bangarpet chats"} key={group.category} className="group border-t border-background/10 py-4 first:border-t-0 first:pt-0">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-bold transition-colors hover:text-secondary [&::-webkit-details-marker]:hidden">
                 <span className="flex items-center gap-3">
                   {group.category}
@@ -187,7 +187,7 @@ const Footer = () => (
       </section>
 
       <div className="mt-10 flex flex-col gap-2 border-t border-background/10 pt-6 text-xs text-background/70 sm:flex-row sm:items-center sm:justify-between">
-        <p>© {new Date().getFullYear()} Bangarpet Chatzz. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Bangarpet Chatzz™. All rights reserved.</p>
         <p>Prices, menu availability and terms vary by location. No guaranteed earnings.</p>
       </div>
     </div>

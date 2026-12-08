@@ -31,7 +31,7 @@ const ROISection = () => (
         <div>
           <span className="eyebrow">Growth Strategy</span>
           <h3 className="h-sec mb-4">Marketing Strategy</h3>
-          <p className="text-sm text-muted-foreground">BANGARPET CHATZz marketing is visibility-led, not ad-heavy. Digital marketing is optional; foot traffic and habit formation drive most sales.</p>
+          <p className="text-sm text-muted-foreground">BANGARPET CHATZz™ marketing is visibility-led, not ad-heavy. Digital marketing is optional; foot traffic and habit formation drive most sales.</p>
           <p className="text-sm font-medium text-primary mt-6">Our advantage: being present exactly when hunger peaks.</p>
         </div>
         <div className="lg:col-span-2 grid sm:grid-cols-2 gap-4">

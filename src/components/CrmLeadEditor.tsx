@@ -11,7 +11,7 @@ export const selectClass = 'h-10 w-full rounded-md border border-input bg-backgr
 export function CrmLeadEditor({ lead, trainers, activity, close, refresh }: { lead: Lead; trainers: Trainer[]; activity: Activity[]; close: () => void; refresh: () => Promise<void> }) {
   const [draft, setDraft] = useState(lead);
   const [note, setNote] = useState('');
-  const [message, setMessage] = useState(`Hi ${lead.name || 'there'}, this is the Bangarpet Chatzz team following up on your ${lead.model} enquiry in ${lead.city || 'your city'}. When would be a good time to discuss your plans?`);
+  const [message, setMessage] = useState(`Hi ${lead.name || 'there'}, this is the Bangarpet Chatzz™ team following up on your ${lead.model} enquiry in ${lead.city || 'your city'}. When would be a good time to discuss your plans?`);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const update = (key: keyof Lead, value: string) => setDraft(p => ({ ...p, [key]: value }));

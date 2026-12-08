@@ -14,5 +14,5 @@ export const outletModels = [
 ];
 
 export function outletEnquiry(title: string, investment: number) {
-  return `https://wa.me/919738959525?text=${encodeURIComponent(`Hi, I'm interested in the Bangarpet Chatzz ${title} with ₹${investment.toLocaleString("en-IN")} total investment. Please share confirmed specifications, inclusions and payment terms.`)}`;
+  return `https://wa.me/919738959525?text=${encodeURIComponent(`Hi, I'm interested in the Bangarpet Chatzz™ ${title} with ₹${investment.toLocaleString("en-IN")} total investment. Please share confirmed specifications, inclusions and payment terms.`)}`;
 }

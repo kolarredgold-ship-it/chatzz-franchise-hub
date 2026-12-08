@@ -17,7 +17,7 @@ const SecretMasala = () => (
           🌶️ Secret <span className="text-secondary">Masala</span>
         </h2>
         <p className="text-background/60 max-w-xl">
-          The soul of every Bangarpet Chatzz dish — crafted with proprietary spice blends.
+          The soul of every Bangarpet Chatzz™ dish — crafted with proprietary spice blends.
         </p>
       </div>
 

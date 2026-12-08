@@ -25,7 +25,7 @@ const DemandSection = () => (
         </div>
         <div className="lg:row-span-2 border-l-2 border-primary pl-6">
           <TrendingUp className="h-8 w-8 mb-4 text-primary" />
-          <h3 className="h-card mb-5">Why This Benefits BANGARPET CHATZz</h3>
+          <h3 className="h-card mb-5">Why This Benefits BANGARPET CHATZz™</h3>
           <ul className="space-y-3">
             {benefits.map((b) => <li key={b} className="flex gap-3 text-sm"><Check className="h-5 w-5 shrink-0" />{b}</li>)}
           </ul>

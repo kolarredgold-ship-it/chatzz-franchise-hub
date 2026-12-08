@@ -2,7 +2,7 @@ import { Check, GraduationCap, Store, Coffee, MessageCircle } from "lucide-react
 import { Button } from "@/components/ui/button";
 import { outletModels, outletEnquiry } from "@/lib/outlet-models";
 
-const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%20franchise.%20Please%20share%20details.";
+const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%E2%84%A2%20franchise.%20Please%20share%20details.";
 
 const models = [
   {
@@ -33,11 +33,11 @@ const models = [
   {
     tag: "Model 2",
     icon: Store,
-    title: "Bangarpet Chatzz Franchise & Branding",
+    title: "Bangarpet Chatzz™ Franchise & Branding",
     price: "₹1,49,999",
     features: [
       "Everything in Business Training Program",
-      "Right to Use the Bangarpet Chatzz Brand*",
+      "Right to Use the Bangarpet Chatzz™ Brand*",
       "Branding Support",
       "Franchise Guidance",
       "Online or Offline Training (3–6 Days)",
@@ -146,7 +146,7 @@ const BusinessModels = () => (
       <div id="outlet-models" className="scroll-mt-24 mt-16 pt-12 border-t border-border">
         <span className="eyebrow text-primary">Model 3</span>
         <h2 className="h-sec mb-4"><span className="text-gradient">Café</span> Model</h2>
-        <p className="max-w-2xl mb-8 text-muted-foreground">Total investment options for your Bangarpet Chatzz outlet. Suggested specifications below are indicative and subject to location and final approval.</p>
+        <p className="max-w-2xl mb-8 text-muted-foreground">Total investment options for your Bangarpet Chatzz™ outlet. Suggested specifications below are indicative and subject to location and final approval.</p>
         <div className="grid gap-6">
           {outletModels.map(m => <article key={m.id} className="grid min-w-0 gap-x-12 md:grid-cols-2 border-y border-border py-8">
             <div className="mb-5 flex items-center gap-3 text-primary"><Coffee className="h-7 w-7" /><h3 className="text-2xl font-extrabold">{m.title}</h3></div>

@@ -20,7 +20,7 @@ const EnquirySection = () => {
       return;
     }
 
-    const msg = `Hi, I'm interested in Bangarpet Chatzz.%0A%0AName: ${name || "N/A"}%0AMobile: ${mobile}%0ACity: ${city || "N/A"}%0AInterested Model: ${model || "N/A"}`;
+    const msg = `Hi, I'm interested in Bangarpet Chatzz™.%0A%0AName: ${name || "N/A"}%0AMobile: ${mobile}%0ACity: ${city || "N/A"}%0AInterested Model: ${model || "N/A"}`;
     window.open(`https://wa.me/919738959525?text=${msg}`, "_blank");
   };
 
@@ -66,7 +66,7 @@ const EnquirySection = () => {
             <a href="tel:9738959525"><Phone className="mr-2 h-5 w-5" /> Call Now</a>
           </Button>
           <Button asChild variant="outline" size="lg" className="border-brand text-brand hover:bg-brand/10">
-            <a href="https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20Bangarpet%20ChatzZ%20franchise." target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20Bangarpet%20ChatzZ%E2%84%A2%20franchise." target="_blank" rel="noopener noreferrer">
               <MessageCircle className="mr-2 h-5 w-5" /> WhatsApp Chat
             </a>
           </Button>

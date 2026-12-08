@@ -7,7 +7,7 @@ export const advisorResponseSchema = z.object({
 });
 export type AdvisorResponse = z.infer<typeof advisorResponseSchema>;
 export function advisorWhatsApp(budget: string, city: string, goals: string, recommendation?: string) {
-  const message = `Hi, I'm interested in Bangarpet Chatzz.\nBudget: ₹${budget}\nCity: ${city}\nBusiness goals: ${goals}${recommendation ? `\nAdvisor recommendation: ${recommendation}` : ""}`;
+  const message = `Hi, I'm interested in Bangarpet Chatzz™.\nBudget: ₹${budget}\nCity: ${city}\nBusiness goals: ${goals}${recommendation ? `\nAdvisor recommendation: ${recommendation}` : ""}`;
   return `https://wa.me/919738959525?text=${encodeURIComponent(message)}`;
 }
 export const formatRupees = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;

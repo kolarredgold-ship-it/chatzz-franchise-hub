@@ -13,15 +13,15 @@ const AboutSection = () => (
       <div className="grid gap-8 lg:gap-16 md:grid-cols-12">
         <div className="md:col-span-5">
           <span className="eyebrow text-primary">Why It Works</span>
-          <h2 className="h-sec leading-tight">Bangarpet Chats Franchise with <span className="text-primary">Bangarpet Chatzz</span></h2>
+          <h2 className="h-sec leading-tight">Bangarpet Chats Franchise with <span className="text-primary">Bangarpet Chatzz™</span></h2>
           <p className="mt-6 text-sm text-muted-foreground">Our franchise model is structured, repeatable, and location-optimized, making it ideal for both first-time entrepreneurs and experienced food business operators.</p>
         </div>
         <div className="space-y-6 md:col-span-7 md:pl-10 md:pt-8">
         <p className="text-base leading-relaxed text-muted-foreground">
-          Looking for a Bangarpet chats franchise in Karnataka? Bangarpet Chatzz brings traditional Bangarpet-style chaats and pani puri together with business training and franchise branding options. Our focus is speed, hygiene, and consistency in high-footfall urban locations.
+          Looking for a Bangarpet chats franchise in Karnataka? Bangarpet Chatzz™ brings traditional Bangarpet-style chaats and pani puri together with business training and franchise branding options. Our focus is speed, hygiene, and consistency in high-footfall urban locations.
         </p>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          Unlike restaurants that depend on long dining cycles or cafés that rely on premium pricing, BANGARPET CHATZz operates as a high-turnover, snack-focused business designed for today's fast-moving consumers—students, office-goers, families, and evening snack lovers.
+          Unlike restaurants that depend on long dining cycles or cafés that rely on premium pricing, BANGARPET CHATZz™ operates as a high-turnover, snack-focused business designed for today's fast-moving consumers—students, office-goers, families, and evening snack lovers.
         </p>
         </div>
       </div>

@@ -44,7 +44,7 @@ const CompetitiveEdge = () => (
 
         <div className="rounded-lg border-2 border-primary bg-background p-8">
           <h3 className="h-card mb-6 text-gradient">
-            BANGARPET CHATZz
+            BANGARPET CHATZz™
           </h3>
           <div className="space-y-4">
             {ourEdge.map((e) => (
