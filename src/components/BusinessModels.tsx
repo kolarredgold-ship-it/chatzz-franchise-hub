@@ -1,55 +1,12 @@
-import { Check, GraduationCap, Store, Coffee, MessageCircle } from "lucide-react";
+import { Check, Coffee, MessageCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+import { programModels } from "@/lib/program-models";
 import { outletModels, outletEnquiry } from "@/lib/outlet-models";
 
 const WHATSAPP_URL = "https://wa.me/919738959525?text=Hi%2C%20I%27m%20interested%20in%20the%20Bangarpet%20Chatzz%E2%84%A2%20franchise.%20Please%20share%20details.";
 
-const models = [
-  {
-    tag: "Model 1",
-    icon: GraduationCap,
-    title: "Business Training Program",
-    price: "₹49,999",
-    features: [
-      "Complete Food Business Training",
-      "Authentic Recipes & Preparation Methods",
-      "Kitchen Setup Guidance",
-      "Operations & Staff Management",
-      "Costing & Pricing Strategy",
-      "Hygiene & Inventory Management",
-      "Online Recorded Training",
-      "Offline Practical Training (3–6 Days)",
-    ],
-    note: {
-      title: "NOTE:",
-      items: [
-        "This is NOT a franchise.",
-        "You operate under your own brand.",
-        "No annual renewal fee.",
-      ],
-    },
-    highlight: false,
-  },
-  {
-    tag: "Model 2",
-    icon: Store,
-    title: "Bangarpet Chatzz™ Franchise & Branding",
-    price: "₹1,49,999",
-    features: [
-      "Everything in Business Training Program",
-      "Right to Use the Bangarpet Chatzz™ Brand*",
-      "Branding Support",
-      "Franchise Guidance",
-      "Online or Offline Training (3–6 Days)",
-    ],
-    renewal: {
-      label: "Annual Brand Renewal Fee",
-      amount: "₹39,999",
-    },
-    disclaimer: "*As per company terms and conditions.",
-    highlight: true,
-  },
-];
+
 
 const BusinessModels = () => (
   <section id="models" className="py-16 md:py-24 bg-background">
@@ -65,7 +22,7 @@ const BusinessModels = () => (
       </div>
 
       <div className="grid md:grid-cols-2 gap-6 lg:gap-10">
-        {models.map((m) => (
+        {programModels.map((m) => (
           <div
             key={m.title}
             className={`relative rounded-lg border p-6 md:p-8 flex flex-col ${
@@ -90,7 +47,7 @@ const BusinessModels = () => (
             {/* Price */}
             <div className="mb-8 pb-6 border-b border-border">
               <div className="inline-block">
-                <span className="h-sec text-primary">{m.price}</span>
+                <span className="h-sec text-primary">₹{m.fee.toLocaleString("en-IN")}</span>
               </div>
             </div>
 
@@ -110,7 +67,7 @@ const BusinessModels = () => (
                 <p className="text-xs font-bold uppercase text-muted-foreground mb-1">
                   {m.renewal.label}
                 </p>
-                <p className="text-2xl font-extrabold text-accent">{m.renewal.amount}</p>
+                <p className="text-2xl font-extrabold text-accent">₹{m.renewal.amount.toLocaleString("en-IN")}</p>
               </div>
             )}
 
@@ -135,6 +92,7 @@ const BusinessModels = () => (
               </div>
             )}
 
+            <Button asChild variant="outline" className="mb-3 w-full" size="lg"><Link to={`/models/${m.slug}`}>Explore {m.tag} <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
             <Button asChild className="w-full rounded-md" size="lg" variant={m.highlight ? "default" : "outline"}>
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Enquire Now</a>
             </Button>
@@ -155,6 +113,7 @@ const BusinessModels = () => (
             <p className="my-5 text-sm">{m.description}</p>
             <h4 className="h-card mb-3">Indicative specifications</h4>
             <dl className="mb-6 divide-y divide-border md:col-start-2 md:row-start-1 md:row-span-5">{m.specifications.map(spec => <div key={spec.label} className="py-3"><dt className="text-xs font-semibold uppercase text-muted-foreground">{spec.label}</dt><dd className="mt-1 text-sm">{spec.value}</dd></div>)}</dl>
+            <Button asChild variant="outline" size="lg" className="mb-3 w-full"><Link to="/models/cafe">Explore Model 3 <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
             <Button asChild size="lg" className="w-full"><a href={outletEnquiry(m.title, m.investment)} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Enquire about café</a></Button>
           </article>)}
         </div>

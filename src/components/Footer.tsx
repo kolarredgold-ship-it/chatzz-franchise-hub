@@ -24,9 +24,9 @@ const factPoints = [
 ];
 
 const programLinks = [
-  { label: "Business Training Program", note: "₹49,999 program fee", href: "/#models" },
-  { label: "Franchise & Branding Program", note: "₹1,49,999 + ₹39,999 renewal", href: "/#models" },
-  { label: "Model 3 · Café Model", note: "₹15,00,000 total investment", href: "/#outlet-models" },
+  { label: "Business Training Program", note: "₹49,999 program fee", href: "/models/business-training" },
+  { label: "Franchise & Branding Program", note: "₹1,49,999 + ₹39,999 renewal", href: "/models/franchise-branding" },
+  { label: "Model 3 · Café Model", note: "₹15,00,000 total investment", href: "/models/cafe" },
 ];
 
 const ColumnLabel = ({ children }: { children: string }) => (

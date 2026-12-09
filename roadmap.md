@@ -1,4 +1,5 @@
 # Tasks
+- [x] Create separate pages for all three models with visible links to the 11 search topics; verify prices, WhatsApp enquiries, guide/home navigation and unknown-model handling on phone, tablet and desktop. Ten focused tests pass; reported useMemo error absent.
 - [ ] Audit and remove repeated homepage content, redesigning sections where needed while preserving required brand facts and enquiry flows.
 - [x] Add the 11 Bangarpet chats SEO pages directly to the homepage footer; verified every destination and the first landing page, with four guide tests passing and no runtime errors.
 - [x] Remove the Franchise guides section from the homepage only; retain the guide pages and their footer links elsewhere.

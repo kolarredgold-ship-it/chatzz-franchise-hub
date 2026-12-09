@@ -31,6 +31,7 @@
 - Retired model names may remain readable and editable on historical CRM records, but must not appear in the new-lead model selector; preserve follow-up history when retiring offers.
 
 ## Franchise research
+- Use one model-page template with shared program and outlet data; link the existing search guides visibly rather than duplicating or hiding keywords, so fees and guide destinations stay consistent.
 - Keep published comparison guides in the local curated content collection with official sources for named competitor facts; this prevents unsupported pricing and availability claims.
 - Merge brand-query guides into the shared research collection and route template so hero links, footer listings and directory filters resolve the same content without duplicating pages.
 - Give public research routes their own metadata through Helmet, with canonical URLs owned by each route and a sitemap excluding private workspace routes; the static head remains the sitewide social fallback.
