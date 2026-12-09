@@ -16,6 +16,9 @@ import ROISection from "@/components/ROISection";
 import EnquirySection from "@/components/EnquirySection";
 import Footer from "@/components/Footer";
 import { PageHead } from "@/components/PageHead";
+import DemandSection from "@/components/DemandSection";
+import CompetitiveEdge from "@/components/CompetitiveEdge";
+import ConsumerInsights from "@/components/ConsumerInsights";
 
 const Index = () => (
   <div className="homepage min-h-screen">
